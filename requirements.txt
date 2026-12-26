@@ -1,0 +1,8 @@
+Pillow
+numpy
+opencv-python
+librosa
+soundfile
+scenedetect
+openai-whisper
+edge-tts
