@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "policy": "Track every weekly Google Drive cleanup run. Uses recoverable Drive Trash (`gdrive mutate trash`) ONLY — never empty-trash. Retains files newer than or equal to cutoff_date (7 days).",
+  "runs": [
+    {
+      "timestamp_ist": "2026-12-31T18:37:17+05:30",
+      "mode": "dry_run",
+      "cutoff_date": "2026-12-24",
+      "kept_count": 9,
+      "eligible_count": 0,
+      "trashed_count": 0,
+      "errors_count": 0
+    },
+    {
+      "timestamp_ist": "2026-12-31T18:37:18+05:30",
+      "mode": "dry_run",
+      "cutoff_date": "2026-12-29",
+      "kept_count": 6,
+      "eligible_count": 3,
+      "trashed_count": 0,
+      "errors_count": 0
+    }
+  ],
+  "trashed_files": []
+}

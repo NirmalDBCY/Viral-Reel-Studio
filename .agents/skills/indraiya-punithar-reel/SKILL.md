@@ -23,9 +23,9 @@ Follow every rule below strictly when researching, scripting, designing, automat
    - Save completed MP4/video files **ONLY to Google Drive** folder `Indraiya Punithar` (`15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe`).
    - **NEVER commit, push, or upload `.mp4` / `.wav` files to GitHub** (`config/automation.json` enforces `"github_video_upload_enabled": false`). Do NOT create new `download-*` branches until explicitly reactivated by the user.
    - Keep GitHub strictly for source code, configs, prompts, scripts, docs, research, and history JSONs.
-7. **DAILY 4:00 PM IST (`Asia/Kolkata`) SCHEDULE:**
-   - Cloud GitHub Actions workflow: `.github/workflows/daily-indraiya-punithar.yml` (`30 10 * * *` UTC == `16:00 IST`, Drive-only, never pushes videos to GitHub).
-   - Local cloud-VM cron: `CRON_TZ=Asia/Kolkata`, `0 16 * * *` running idempotent `pipeline/daily_runner.py`.
+7. **DAILY 4:00 PM IST & WEEKLY DRIVE CLEANUP (`Asia/Kolkata`):**
+   - Daily generation: GitHub Actions `.github/workflows/daily-indraiya-punithar.yml` (`30 10 * * *` UTC == `16:00 IST`) + VM cron `0 16 * * *` (`pipeline/daily_runner.py`).
+   - **Weekly cleanup (past-week images & videos):** GitHub Actions `.github/workflows/weekly-drive-cleanup.yml` (`0 11 * * 0` UTC == Sundays `16:30 IST`) + VM cron `30 16 * * 0` (`pipeline/drive_cleanup.py --apply`). Moves media strictly older than **`7 days`** in Drive folder `15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe` to **recoverable Drive Trash ONLY** (`gdrive mutate trash`, never `empty-trash`), tracked in `history/DRIVE_CLEANUP_HISTORY.json` and `logs/DRIVE_CLEANUP_LOG.jsonl`.
 8. **Unique Daily Colour Theme & Slow Copyright-Free Music:**
    - Never repeat a colour theme (`history/COLOR_THEME_HISTORY.json`).
    - Never repeat slow Public Domain / CC0 real acoustic music (`history/MUSIC_HISTORY.json`); EQ-carve (`-4 dB @ 2.1 kHz`), `highpass=70`, `lowpass=8500`, sidechain-duck under speech, master to **`-14.0 LUFS`**.

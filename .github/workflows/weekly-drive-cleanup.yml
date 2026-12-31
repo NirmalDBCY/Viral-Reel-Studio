@@ -1,0 +1,61 @@
+# Weekly Google Drive cleanup for Indraiya Punithar (Sundays 4:30 PM IST = 11:00 AM UTC).
+# Clears video and image files strictly older than 7 days inside folder
+# 15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe using recoverable Drive Trash (never empty-trash).
+# Runs safely with explicit skip notice until GDRIVE_CREDENTIALS_JSON secret is configured.
+
+name: Weekly Drive Cleanup (Sundays 4:30 PM IST)
+
+on:
+  schedule:
+    # 11:00 UTC Sunday == 16:30 IST Sunday (30 min after Sunday 4 PM IST daily Reel job)
+    - cron: '0 11 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run dry-run inspection only (no trashing)'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indraiya-punithar-drive-cleanup
+  cancel-in-progress: false
+
+jobs:
+  weekly-drive-cleanup:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - name: Checkout source code only
+        uses: actions/checkout@v4
+        with:
+          ref: feat/voicestudio-tamil-devotional
+
+      - name: Check Drive credentials secret
+        id: check
+        env:
+          HAS_DRIVE: ${{ secrets.GDRIVE_CREDENTIALS_JSON != '' }}
+        run: |
+          echo "has_drive=$HAS_DRIVE" >> "$GITHUB_OUTPUT"
+          if [ "$HAS_DRIVE" != "true" ]; then
+            echo "::notice::Weekly Drive cleanup workflow is ready and held safely. Add GDRIVE_CREDENTIALS_JSON secret to enable cloud execution."
+          fi
+
+      - name: Setup Python
+        if: steps.check.outputs.has_drive == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run weekly Drive cleanup (recoverable Trash only)
+        if: steps.check.outputs.has_drive == 'true'
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 Indraiya-Punithar/pipeline/drive_cleanup.py --dry-run
+          else
+            python3 Indraiya-Punithar/pipeline/drive_cleanup.py --apply
+          fi

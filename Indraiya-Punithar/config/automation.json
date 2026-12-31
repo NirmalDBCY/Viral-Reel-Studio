@@ -25,6 +25,19 @@
     "target_offset_days": 1,
     "deduplicate_by_date": true
   },
+  "weekly_drive_cleanup": {
+    "enabled": true,
+    "folder_id": "15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
+    "retention_days": 7,
+    "mode": "trash_recoverable",
+    "never_empty_trash": true,
+    "media_only": true,
+    "timezone": "Asia/Kolkata",
+    "local_time": "16:30",
+    "weekday": "Sunday",
+    "ist_cron": "30 16 * * 0",
+    "utc_cron": "0 11 * * 0"
+  },
   "voice_pool_policy": {
     "locked": true,
     "provider": "voicestudio",
