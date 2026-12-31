@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated_at": "2026-12-31",
   "storage_policy": {
     "drive_only_video_storage": true,
@@ -8,6 +8,13 @@
     "drive_folder_url": "https://drive.google.com/drive/folders/15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
     "github_video_upload_enabled": false,
     "github_video_upload_note": "HELD and DISABLED per user instruction (2026-12-31). Existing download-* branches are preserved untouched. Do not commit, push, or upload MP4/WAV files to GitHub unless explicitly reactivated by the user."
+  },
+  "branding": {
+    "preview_image_title": "Indraiya Punithar",
+    "preview_image_tamil_title_removed": true,
+    "video_title_tamil": "இன்றைய புனிதர்",
+    "unknown_year_blank": true,
+    "show_image_credits": false
   },
   "schedule": {
     "timezone": "Asia/Kolkata",
@@ -19,22 +26,18 @@
     "deduplicate_by_date": true
   },
   "voice_pool_policy": {
-    "unique_per_video": true,
-    "never_reuse_without_override": true,
-    "even_dates": {
-      "mode": "single",
-      "roles": ["young_female"],
-      "age": "young adult",
-      "genders": ["female"]
-    },
-    "odd_dates": {
-      "mode": "duet_alternating_scenes",
-      "roles": ["young_female", "young_male"],
-      "age": "young adult",
-      "genders": ["female", "male"]
-    },
+    "locked": true,
+    "provider": "voicestudio",
+    "locked_voice_profile_id": "fa545b6c",
+    "locked_voice_name": "Indraiya Punithar Young Female 2027-01-01",
+    "male_voice_allowed": false,
+    "gender": "female",
+    "age": "young adult",
+    "instruct": "female, young adult, moderate pitch, indian accent",
     "default_language": "ta",
     "script_mode": "tamil",
+    "speed": 0.96,
+    "fallback_allowed": false,
     "banned_voice_ids": [
       "ta-IN-PallaviNeural",
       "ta-SG-VenbaNeural"

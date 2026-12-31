@@ -186,14 +186,16 @@ def render_poster_frame(
     portrait_img: Image.Image,
     is_closing: bool = False,
     ken_burns_p: float = 0.0,
+    is_preview: bool = False,
 ) -> Image.Image:
     """
     Build the fixed signature Opening Preview Poster (Scene 1) and Closing Poster (Scene 6).
     Layout strictly matches requirements:
       - Large framed saint portrait (main upper-center area, face never overlapped)
       - Saint's Name below portrait
-      - Birth Year – Death Year below name (only verified historical dates!)
-      - Exact Tamil title 'இன்றைய புனிதர்' at bottom center
+      - Birth Year – Death Year below name (blank if unknown; never fabricated)
+      - Preview image ONLY (is_preview=True): 'Indraiya Punithar' (English, no Tamil title)
+      - Video Scene 1 & Scene 6 (is_preview=False): 'இன்றைய புனிதர்' (Tamil)
     """
     canvas = _make_canvas_bg("accent", theme)
     accent_rgb = hex_to_rgb(theme["accent"])
@@ -321,17 +323,31 @@ def render_poster_frame(
             r_font = load_font(NOTO_SANS_BOLD, 23)
             draw_tracked_text(d, W // 2, role_y, role_text, r_font, (*accent_soft_rgb, 220), tracking=4)
 
-    # Bottom Centre REQUIRED exact Tamil title: இன்றைய புனிதர்
-    title_plate = render_tamil_plate(
-        "இன்றைய புனிதர்",
-        NOTO_SERIF_TAMIL_BOLD,
-        82,
-        (*ivory_rgb, 255),
-        max_width=940,
-        glow_rgba=(*accent_rgb, 95),
-        shadow_rgba=(*primary_dark_rgb, 190),
-    )
-    canvas.alpha_composite(title_plate, ((W - title_plate.width) // 2, 1656))
+    # Bottom Centre title:
+    #   - Preview image ONLY (is_preview=True): 'Indraiya Punithar' (English, Tamil title removed)
+    #   - Video Scene 1 & Scene 6 (is_preview=False): exact Tamil 'இன்றைய புனிதர்'
+    if is_preview:
+        en_title_text = meta.get("preview_title_en", "Indraiya Punithar")
+        en_title_font = load_font(INSTRUMENT_REGULAR, 96)
+        glow_layer = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow_layer)
+        gd.text((W // 2, 95), en_title_text, font=en_title_font, fill=(*accent_rgb, 110), anchor="mm")
+        glow_layer = glow_layer.filter(ImageFilter.GaussianBlur(radius=14))
+        canvas.alpha_composite(glow_layer, (0, 1612))
+        d = ImageDraw.Draw(canvas)
+        d.text((W // 2 + 2, 1710), en_title_text, font=en_title_font, fill=(*primary_dark_rgb, 195), anchor="mm")
+        d.text((W // 2, 1707), en_title_text, font=en_title_font, fill=(*ivory_rgb, 255), anchor="mm")
+    else:
+        title_plate = render_tamil_plate(
+            "இன்றைய புனிதர்",
+            NOTO_SERIF_TAMIL_BOLD,
+            82,
+            (*ivory_rgb, 255),
+            max_width=940,
+            glow_rgba=(*accent_rgb, 95),
+            shadow_rgba=(*primary_dark_rgb, 190),
+        )
+        canvas.alpha_composite(title_plate, ((W - title_plate.width) // 2, 1656))
 
     # Theme micro-label at very bottom (tasteful, unobtrusive)
     if not is_closing:
@@ -469,8 +485,10 @@ def render_reel(
         img_path = assets_root / sc["image"]
         scene_imgs.append(Image.open(img_path).convert("RGB"))
 
-    # Export standalone Opening Preview Poster PNG
-    preview_img = render_poster_frame(config["meta"], theme, scene_imgs[0], is_closing=False, ken_burns_p=0.15)
+    # Export standalone Opening Preview Poster PNG ('Indraiya Punithar' in English ONLY — no Tamil title on preview image)
+    preview_img = render_poster_frame(
+        config["meta"], theme, scene_imgs[0], is_closing=False, ken_burns_p=0.15, is_preview=True
+    )
     out_preview_png.parent.mkdir(parents=True, exist_ok=True)
     preview_img.convert("RGB").save(out_preview_png, quality=96)
 

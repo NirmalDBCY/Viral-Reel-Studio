@@ -41,7 +41,12 @@ def save_voice_history(data: dict[str, Any], path: Path = VOICE_HISTORY_PATH) ->
 
 
 def required_genders_for_date(date_str: str) -> list[str]:
-    """Even dates -> ['female']; odd dates -> ['female', 'male'] (younger versions)."""
+    """Honor locked female-only policy in config/automation.json (fallback: even=female, odd=female+male)."""
+    auto_cfg_path = PROJECT_DIR / "config" / "automation.json"
+    if auto_cfg_path.exists():
+        vp = json.loads(auto_cfg_path.read_text(encoding="utf-8")).get("voice_pool_policy", {})
+        if not vp.get("male_voice_allowed", True):
+            return ["female"]
     day = date.fromisoformat(date_str).day
     return ["female"] if (day % 2 == 0) else ["female", "male"]
 

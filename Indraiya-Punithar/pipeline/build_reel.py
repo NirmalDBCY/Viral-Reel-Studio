@@ -72,7 +72,9 @@ def main() -> None:
         from pipeline.renderer import render_poster_frame
 
         portrait = Image.open(PROJECT_DIR / "assets" / cfg["scenes"][0]["image"]).convert("RGB")
-        preview_img = render_poster_frame(cfg["meta"], theme, portrait, is_closing=False, ken_burns_p=0.15)
+        preview_img = render_poster_frame(
+            cfg["meta"], theme, portrait, is_closing=False, ken_burns_p=0.15, is_preview=True
+        )
         out_preview.parent.mkdir(parents=True, exist_ok=True)
         preview_img.convert("RGB").save(out_preview, quality=96)
         fixed_preview.parent.mkdir(parents=True, exist_ok=True)

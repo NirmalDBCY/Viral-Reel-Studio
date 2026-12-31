@@ -6,22 +6,18 @@
     "saint_name_ta": "தூய மரியா, இறைவனின் தாய்",
     "feast_badge": "JANUARY 1 • SOLEMNITY",
     "closing_badge": "INDRAIYA PUNITHAR",
+    "preview_title_en": "Indraiya Punithar",
     "years_display": "",
     "role_en": "OCTAVE OF CHRISTMAS • WORLD DAY OF PEACE",
     "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
     "show_image_credits": false,
     "theme_id": "midnight_ivory",
-    "voice_mode": "odd_date_young_duet",
+    "voice_mode": "locked_young_female",
     "voices": {
       "young_female": {
         "profile_id": "fa545b6c",
         "instruct": "female, young adult, moderate pitch, indian accent",
-        "seed": 101
-      },
-      "young_male": {
-        "profile_id": "3884cb4d",
-        "instruct": "male, young adult, moderate pitch, indian accent",
-        "seed": 202
+        "seed": 174
       }
     },
     "music_file": "background_music/2027-01-01_beethoven_moonlight_adagio_pd.mp3",
@@ -37,7 +33,7 @@
       "image": "saint_images/mary_hero_bouguereau.jpg",
       "voice_role": "young_female",
       "min_duration_sec": 3.8,
-      "scene_pause_ms": 380,
+      "scene_pause_ms": 360,
       "cues": [
         {
           "tts_tamil": "இன்றைய புனிதர், தூய மரியா, இறைவனின் தாய்.",
@@ -52,7 +48,7 @@
       "type": "editorial",
       "canvas_mode": "ivory",
       "image": "saint_images/mary_02_virgin_angels.jpg",
-      "voice_role": "young_male",
+      "voice_role": "young_female",
       "kicker": "JANUARY 1 • SOLEMNITY",
       "hero_en": "Mother of *God.*",
       "zoom_start": 1.0,
@@ -100,7 +96,7 @@
       "type": "editorial",
       "canvas_mode": "dark",
       "image": "saint_images/mary_03_prayer.jpg",
-      "voice_role": "young_male",
+      "voice_role": "young_female",
       "kicker": "LUKE 2:19",
       "hero_en": "Kept in her *Heart.*",
       "zoom_start": 1.0,
@@ -148,9 +144,9 @@
       "type": "closing_poster",
       "canvas_mode": "accent",
       "image": "saint_images/mary_hero_bouguereau.jpg",
-      "voice_role": "young_male",
-      "min_duration_sec": 4.2,
-      "scene_pause_ms": 700,
+      "voice_role": "young_female",
+      "min_duration_sec": 4.0,
+      "scene_pause_ms": 650,
       "cues": [
         {
           "tts_tamil": "இன்றைய புனிதர், தினமும் அறிய எங்களைப் பின்தொடருங்கள்.",

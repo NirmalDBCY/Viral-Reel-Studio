@@ -1,29 +1,27 @@
 {
   "locked": true,
-  "provider": "sarvam",
-  "voice_id": "anushka",
-  "model_id": "bulbul:v2",
+  "provider": "voicestudio",
+  "voice_id": "fa545b6c",
+  "model_id": "omnivoice",
   "locale": "ta-IN",
   "gender": "Female",
-  "style": "Warm, gentle, serene, clear, devotional Tamil female storyteller",
-  "sarvam_pitch": -0.05,
-  "sarvam_pace": 0.92,
-  "sarvam_loudness": 1.15,
-  "sentence_pause_ms": 380,
-  "scene_pause_ms": 500,
+  "male_voice_allowed": false,
+  "style": "Clear, fluent, natural, warm, emotional young Tamil female human-like storyteller",
+  "sentence_pause_ms": 360,
+  "scene_pause_ms": 480,
   "prefer_tamil_unicode_for_provider": true,
   "fallback_allowed": false,
   "voicestudio": {
     "base_url": "http://127.0.0.1:3900",
-    "voice_id": "6825ed9b",
-    "profile_name": "Indraiya Punithar Devotional Tamil",
+    "voice_id": "fa545b6c",
+    "profile_name": "Indraiya Punithar Young Female 2027-01-01",
     "model": "omnivoice",
     "language": "ta",
-    "speed": 0.94,
-    "seed": 42,
-    "instruct": "female, middle-aged, low pitch, indian accent",
-    "design_description": "A warm, gentle, mature Tamil female devotional storyteller with soft, clear, calm, reverent, emotionally expressive delivery and natural pauses",
-    "instructions": "female, middle-aged, low pitch, indian accent"
+    "speed": 0.96,
+    "seed": 174,
+    "instruct": "female, young adult, moderate pitch, indian accent",
+    "design_description": "Clear, natural, fluent young Tamil female storyteller with warm human-like emotion, gentle flow, clear Tamil pronunciation, and natural pauses — never robotic or artificial.",
+    "instructions": "female, young adult, moderate pitch, indian accent"
   },
   "alternative_provider": {
     "provider": "elevenlabs",
@@ -46,6 +44,11 @@
       "provider": "edge-tts",
       "voice_id": "ta-SG-VenbaNeural",
       "reason": "Rejected by user on 2026-12-29 as unclear, unnatural, and lacking spiritual emotional expression. Permanently banned."
+    },
+    {
+      "provider": "voicestudio",
+      "voice_id": "3884cb4d",
+      "reason": "User explicitly requested young female profile fa545b6c ONLY (no male voice) on 2026-12-31."
     }
   ]
 }
