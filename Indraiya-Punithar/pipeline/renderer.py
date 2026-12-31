@@ -194,7 +194,7 @@ def render_poster_frame(
       - Large framed saint portrait (main upper-center area, face never overlapped)
       - Saint's Name below portrait
       - Birth Year – Death Year below name (blank if unknown; never fabricated)
-      - Preview image ONLY (is_preview=True): 'Indraiya Punithar' (English, no Tamil title)
+      - Preview image ONLY (is_preview=True): 'INDRAIYA PUNITHAR' (ALL CAPS English, no Tamil title)
       - Video Scene 1 & Scene 6 (is_preview=False): 'இன்றைய புனிதர்' (Tamil)
     """
     canvas = _make_canvas_bg("accent", theme)
@@ -327,8 +327,16 @@ def render_poster_frame(
     #   - Preview image ONLY (is_preview=True): 'Indraiya Punithar' (English, Tamil title removed)
     #   - Video Scene 1 & Scene 6 (is_preview=False): exact Tamil 'இன்றைய புனிதர்'
     if is_preview:
-        en_title_text = meta.get("preview_title_en", "Indraiya Punithar")
-        en_title_font = load_font(INSTRUMENT_REGULAR, 96)
+        en_title_text = (meta.get("preview_title_en") or "INDRAIYA PUNITHAR").strip().upper()
+        font_sz = 96
+        en_title_font = load_font(INSTRUMENT_REGULAR, font_sz)
+        # Keep generous horizontal safe margins for all-caps display text
+        while font_sz > 60:
+            bbox = en_title_font.getbbox(en_title_text)
+            if (bbox[2] - bbox[0]) <= 920:
+                break
+            font_sz -= 2
+            en_title_font = load_font(INSTRUMENT_REGULAR, font_sz)
         glow_layer = Image.new("RGBA", (W, 200), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow_layer)
         gd.text((W // 2, 95), en_title_text, font=en_title_font, fill=(*accent_rgb, 110), anchor="mm")

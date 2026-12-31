@@ -1,6 +1,6 @@
 ---
 name: indraiya-punithar-reel
-description: "Create daily 9:16 (1080x1920, 30-45s) Tamil Catholic Saint of the Day documentary Reels for @IndraiyaPunithar using ONLY locked VoiceStudio young female profile fa545b6c (NO male voice), natural emotional clear Tamil flow, English 'Indraiya Punithar' on the preview image ONLY (Tamil 'இன்றைய புனிதர்' inside video scenes), Drive-only video storage (GitHub video uploads held and disabled), daily 4:00 PM IST scheduling, unique slow copyright-free acoustic music, unique daily sacred colour themes, blank unknown-year rule, clean image-only artwork frames, and HarfBuzz/RAQM Tamil subtitles."
+description: "Create daily 9:16 (1080x1920, 30-45s) Tamil Catholic Saint of the Day documentary Reels for @IndraiyaPunithar using ONLY locked VoiceStudio young female profile fa545b6c (NO male voice), natural emotional clear Tamil flow, ALL CAPS English 'INDRAIYA PUNITHAR' on the preview image ONLY (Tamil 'இன்றைய புனிதர்' inside video scenes), Drive-only video storage (GitHub video uploads held and disabled), daily 4:00 PM IST scheduling, unique slow copyright-free acoustic music, unique daily sacred colour themes, blank unknown-year rule, clean image-only artwork frames, and HarfBuzz/RAQM Tamil subtitles."
 ---
 # Indraiya Punithar (இன்றைய புனிதர்) — Daily Catholic Saint Reel Skill
 
@@ -15,7 +15,7 @@ Follow every rule below strictly when researching, scripting, designing, automat
    - **PERMANENTLY BANNED:** Flat `edge-tts` voices (`ta-IN-PallaviNeural`, `ta-SG-VenbaNeural`). Zero silent fallback (`fallback_allowed: false`).
    - Run per-scene acoustic QA (`pipeline/voice_rotation.py`: `ffprobe`, `RMS >= 0.06`, `std_f0 >= 15 Hz`, female register `median_f0 >= 160 Hz`). Auto-retry **only** failed scenes with a new seed, keeping approved scenes intact. Level RMS smoothly across all scenes (`~0.155`).
 3. **PREVIEW IMAGE VS VIDEO TITLE RULE (CRITICAL):**
-   - **Standalone Preview Image (`output/previews/...-preview.png` & `previews/saint_preview.png`, `is_preview=True`) ONLY:** Display **`Indraiya Punithar`** in English (`Instrument Serif`) at the bottom center — **REMOVE** Tamil **`இன்றைய புனிதர்`** from the preview image only.
+   - **Standalone Preview Image (`output/previews/...-preview.png` & `previews/saint_preview.png`, `is_preview=True`) ONLY:** Display **`INDRAIYA PUNITHAR`** in **ALL CAPS** English (`Instrument Serif`, auto-fit within safe margins) at the bottom center — **REMOVE** Tamil **`இன்றைய புனிதர்`** from the preview image only.
    - **Video Scene 1 & Scene 6 (`is_preview=False`):** Keep exact Tamil **`இன்றைய புனிதர்`** (`Noto Serif Tamil Bold`).
 4. **UNKNOWN YEAR RULE:** If birth or death year is unknown, **leave it completely blank** (never print `"Unknown"`, `"?"`, or fabricated dates; collapse vertical spacing cleanly).
 5. **CLEAN IMAGES ONLY — NO CREDIT/SOURCE TEXT:** Never display museum names, `"Public Domain"`, `"Wikimedia"`, or URL captions on frames (`show_image_credits: false`). Log privately in `assets/asset_licenses.json`.
