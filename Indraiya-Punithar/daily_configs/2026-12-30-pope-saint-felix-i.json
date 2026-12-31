@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "date": "2026-12-30",
+    "slug": "pope-saint-felix-i",
+    "saint_name_en": "ST. FELIX I",
+    "saint_name_ta": "புனித முதலாம் பெலிக்ஸ்",
+    "feast_badge": "DECEMBER 30 • POPE",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "274 AD",
+    "role_en": "BISHOP OF ROME • POPE (269–274)",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "deep_purple_silver",
+    "music_file": "background_music/2026-12-30_bach_air_strings_pd.mp3",
+    "music_track_id": "bach_air_strings_usaf_pd",
+    "music_title": "J.S. Bach — Air on the G String (US Air Force Strings)",
+    "music_license": "Public domain"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/felix_hero_cropped.jpg",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 380,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், புனித முதலாம் பெலிக்ஸ் திருத்தந்தை.",
+          "tts_thanglish": "Inraiya punithar, Punitha Mudhalaam Felix Thiruthandhai.",
+          "subtitle_tamil": "இன்றைய புனிதர் — புனித முதலாம் பெலிக்ஸ் திருத்தந்தை",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_02_rome",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/felix_02_basilica.jpg",
+      "kicker": "BISHOP OF ROME • 269–274 AD",
+      "hero_en": "Calm in *Leadership.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "மூன்றாம் நூற்றாண்டில், உரோமைத் திருச்சபையை அமைதியுடனும் விசுவாசத்துடனும் வழிநடத்திய திருத்தந்தை இவர்.",
+          "tts_thanglish": "Moonraam nootraandil, Romapuri Thiruchabaiyai amaithiyudanum visuvaasathudanum vazhinadathiya Thiruthandhai ivar.",
+          "subtitle_tamil": "மூன்றாம் நூற்றாண்டில் உரோமைத் திருச்சபையை அமைதியுடன் வழிநடத்திய திருத்தந்தை இவர்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_03_truth",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/felix_03_mosaic.jpg",
+      "kicker": "DEFENDING THE FAITH",
+      "hero_en": "Guard the *Truth.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.09,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "இயேசு கிறிஸ்துவின் இறைத்தன்மையைப் பற்றித் தவறான கருத்துகள் பரவிய காலத்தில், உண்மையான விசுவாசத்தைத் தெளிவுடன் பாதுகாத்தார்.",
+          "tts_thanglish": "Yesu Kristhuvin iraiththanmaiyai patri thavaraana karuththugal paraviya kaalaththil, unmaiyaana visuvaasaththai thelivudan paadhugaaththaar.",
+          "subtitle_tamil": "இயேசு கிறிஸ்துவின் இறைத்தன்மையைப் பற்றித் தவறான கருத்துகள் பரவிய காலத்தில், உண்மையைத் தெளிவுடன் பாதுகாத்தார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_04_catacomb",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/felix_04_catacomb.jpg",
+      "kicker": "ROMAN CATACOMBS • 3RD CENTURY",
+      "hero_en": "Honour the *Faithful.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.40,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "மறைசாட்சிகளின் தியாகத்தை மதித்து, திருச்சபை மக்கள் நம்பிக்கையுடன் வாழ உறுதியான தலைவராக இருந்தார்.",
+          "tts_thanglish": "Maraisaatchigalin thiyagathai madhiththu, thiruchabai makkal nambikkaiyudan vaazha urudhiyana thalaivaraaga irundhaar.",
+          "subtitle_tamil": "மறைசாட்சிகளின் தியாகத்தை மதித்து, நம்பிக்கையுடன் வாழ உறுதியான தலைவராக இருந்தார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/felix_05_stpeter.jpg",
+      "kicker": "SPIRITUAL LESSON",
+      "hero_en": "Truth with *Peace.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "கலக்கமான காலங்களில் கூட, அமைதியாக உண்மையின் பக்கம் நிற்பதே உண்மையான விசுவாசம் என்பதை இவர் வாழ்வு கற்றுத் தருகிறது.",
+          "tts_thanglish": "Kalakkamana kaalangalil kooda, amaithiyaaga unmaiyin pakkam nirpadhe unmaiyaana visuvaasam enbadhai ivar vaazhvu katru tharugiradhu.",
+          "subtitle_tamil": "கலக்கமான காலங்களில் கூட அமைதியாக உண்மையின் பக்கம் நிற்பதே உண்மையான விசுவாசம்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/felix_hero_cropped.jpg",
+      "min_duration_sec": 4.2,
+      "scene_pause_ms": 700,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர். தினமும் அறிய பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar. Dhinamum ariya pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

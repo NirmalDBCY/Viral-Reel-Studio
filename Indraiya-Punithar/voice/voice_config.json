@@ -1,0 +1,51 @@
+{
+  "locked": true,
+  "provider": "sarvam",
+  "voice_id": "anushka",
+  "model_id": "bulbul:v2",
+  "locale": "ta-IN",
+  "gender": "Female",
+  "style": "Warm, gentle, serene, clear, devotional Tamil female storyteller",
+  "sarvam_pitch": -0.05,
+  "sarvam_pace": 0.92,
+  "sarvam_loudness": 1.15,
+  "sentence_pause_ms": 380,
+  "scene_pause_ms": 500,
+  "prefer_tamil_unicode_for_provider": true,
+  "fallback_allowed": false,
+  "voicestudio": {
+    "base_url": "http://127.0.0.1:3900",
+    "voice_id": "6825ed9b",
+    "profile_name": "Indraiya Punithar Devotional Tamil",
+    "model": "omnivoice",
+    "language": "ta",
+    "speed": 0.94,
+    "seed": 42,
+    "instruct": "female, middle-aged, low pitch, indian accent",
+    "design_description": "A warm, gentle, mature Tamil female devotional storyteller with soft, clear, calm, reverent, emotionally expressive delivery and natural pauses",
+    "instructions": "female, middle-aged, low pitch, indian accent"
+  },
+  "alternative_provider": {
+    "provider": "elevenlabs",
+    "model_id": "eleven_v3",
+    "env_var": "ELEVENLABS_API_KEY",
+    "voice_settings": {
+      "stability": 0.42,
+      "similarity_boost": 0.80,
+      "style": 0.45,
+      "use_speaker_boost": true
+    }
+  },
+  "rejected_voices": [
+    {
+      "provider": "edge-tts",
+      "voice_id": "ta-IN-PallaviNeural",
+      "reason": "Rejected by user on 2026-12-27 as too artificial/robotic. Permanently banned."
+    },
+    {
+      "provider": "edge-tts",
+      "voice_id": "ta-SG-VenbaNeural",
+      "reason": "Rejected by user on 2026-12-29 as unclear, unnatural, and lacking spiritual emotional expression. Permanently banned."
+    }
+  ]
+}

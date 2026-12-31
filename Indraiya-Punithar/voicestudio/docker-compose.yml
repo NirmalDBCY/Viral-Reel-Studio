@@ -1,0 +1,40 @@
+# VoiceStudio — Headless CPU Backend for Indraiya Punithar (Viral-Reel-Studio)
+# Official image: https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio
+# Keeps upstream source completely separate from this repository.
+#
+# Usage:
+#   cp .env.example .env   # then set a random OMNIVOICE_API_KEY
+#   docker compose -f Indraiya-Punithar/voicestudio/docker-compose.yml --env-file Indraiya-Punithar/.env up -d
+
+services:
+  voicestudio:
+    image: ghcr.io/debpalash/voicestudio:stable
+    container_name: indraiya-voicestudio
+    ports:
+      - "127.0.0.1:3900:3900"
+    volumes:
+      - omnivoice-data:/app/omnivoice_data
+      - ../output/audio:/shared_audio
+    environment:
+      - HF_HOME=/app/omnivoice_data/huggingface
+      - HF_TOKEN=${HF_TOKEN:-}
+      - OMNIVOICE_DATA_DIR=/app/omnivoice_data
+      - PYTHONPATH=/app/backend
+      - PYTHONUNBUFFERED=1
+      - OMNIVOICE_SERVER_MODE=1
+      - OMNIVOICE_DEVICE=cpu
+      - OMNIVOICE_ANALYTICS_DISABLED=1
+      - OMNIVOICE_MCP_OUTPUT_MODE=files
+      - OMNIVOICE_MCP_BASE_PATH=/shared_audio
+      - OMNIVOICE_API_KEY=${OMNIVOICE_API_KEY:?Set OMNIVOICE_API_KEY in Indraiya-Punithar/.env}
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:3900/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+    restart: unless-stopped
+
+volumes:
+  omnivoice-data:
+    name: indraiya-voicestudio-data

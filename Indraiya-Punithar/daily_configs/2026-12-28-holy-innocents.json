@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "date": "2026-12-28",
+    "slug": "holy-innocents",
+    "saint_name_en": "HOLY INNOCENTS",
+    "saint_name_ta": "மாசற்ற குழந்தைகள்",
+    "feast_badge": "DECEMBER 28 • FEAST DAY",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "",
+    "role_en": "MARTYRS OF BETHLEHEM • CHRISTMAS OCTAVE",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "burgundy_champagne",
+    "music_key_shift": -2
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/innocents_hero_portrait.jpg",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 380,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், மாசற்ற குழந்தைகள் திருநாள்.",
+          "tts_thanglish": "Inraiya punithar, maasatra kuzhandhaigal thirunaal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — மாசற்ற குழந்தைகள்",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02_bethlehem",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/innocents_02_bethlehem.jpg",
+      "kicker": "MATTHEW 2:13–15 • CHRISTMAS OCTAVE",
+      "hero_en": "Born in *Bethlehem.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.44,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "இயேசு பெத்லகேமில் பிறந்தவுடன், ஆபத்திலிருந்து குழந்தையைக் காக்கத் திருக்குடும்பம் எகிப்துக்குப் புறப்பட்டது.",
+          "tts_thanglish": "Yesu Bethlehem-il pirandhavudan, kooda irundha kuzhandhaigalai kaakka Thirukudumbam Egypt-ukku thappis sendradhu.",
+          "subtitle_tamil": "இயேசு பெத்லகேமில் பிறந்தவுடன் திருக்குடும்பம் எகிப்துக்குப் புறப்பட்டது.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03a_protection",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/innocents_03_flight_egypt.jpg",
+      "kicker": "ST. JOSEPH'S OBEDIENCE",
+      "hero_en": "Guarded with *Faith.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.02,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 300,
+      "cues": [
+        {
+          "tts_tamil": "இறைத்தூதரின் வார்த்தைக்குக் கீழ்ப்படிந்து, புனித யோசேப்பு மரியாவையும் குழந்தை இயேசுவையும் பாதுகாத்தார்.",
+          "tts_thanglish": "Thirudhootharin vaarthaikku kezhpadindhu, Puniththa Joseph, Mariyaiyum Kuzhandhai Yesuvaiyum paadhugaaththaar.",
+          "subtitle_tamil": "இறைத்தூதரின் வார்த்தைக்குக் கீழ்ப்படிந்து புனித யோசேப்பு குடும்பத்தைக் பாதுகாத்தார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_04_remembrance",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/innocents_04_candles.jpg",
+      "kicker": "MATTHEW 2:16–18 • MARTYRS",
+      "hero_en": "Light in *Darkness.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.09,
+      "pan_x": 0.0,
+      "pan_y": -0.025,
+      "anchor_x": 0.50,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 360,
+      "cues": [
+        {
+          "tts_tamil": "ஏரோதின் அநீதியால் உயிரிழந்த அந்த அப்பாவி குழந்தைகளையே, திருச்சபை முதல் மறைசாட்சிகளாக நினைவுகூர்கிறது.",
+          "tts_thanglish": "Herodhuvin aniyayaththaal uyirizhandha andha appavi kuzhandhaigalaiye, Thiruchabai mudhal maraisaatchigalaaga ninaivukoorgiradhu.",
+          "subtitle_tamil": "ஏரோதின் அநீதியால் உயிரிழந்த அப்பாவி குழந்தைகளைத் திருச்சபை நினைவுகூர்கிறது.",
+          "pause_after_ms": 240
+        },
+        {
+          "tts_tamil": "வார்த்தைகளால் அல்ல, தங்கள் மாசற்ற வாழ்வாலேயே இவர்கள் கிறிஸ்துவுக்குச் சாட்சியாக மாறினார்கள்.",
+          "tts_thanglish": "Vaarthaigalaal alla, thangaL maasatra vazhvaale ivargal Kristhuvukku saatchiyaaga maarinaargal.",
+          "subtitle_tamil": "வார்த்தைகளால் அல்ல, தங்கள் மாசற்ற வாழ்வாலேயே கிறிஸ்துவுக்குச் சாட்சியாக மாறினார்கள்.",
+          "pause_after_ms": 240
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/innocents_05_bloch_children.jpg",
+      "kicker": "SPIRITUAL LESSON",
+      "hero_en": "Protect the *Innocent.*",
+      "zoom_start": 1.02,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.46,
+      "anchor_y": 0.56,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "ஒவ்வொரு குழந்தையின் உயிரும் புனிதமானது; பலவீனமானவர்களைப் பாதுகாப்பதே உண்மையான அன்பு என இந்தத் திருநாள் நினைவூட்டுகிறது.",
+          "tts_thanglish": "Ovvoru kuzhandhaiyin uyirum punithamaanadhu; balaveenamaanavargalai paadhugaakkuvadhe unmaiyaana anbu ena indha thirunaal ninaivupaduthugiradhu.",
+          "subtitle_tamil": "ஒவ்வொரு குழந்தையின் உயிரும் புனிதமானது; பலவீனமானவர்களைப் பாதுகாப்பதே உண்மையான அன்பு.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/innocents_hero_portrait.jpg",
+      "min_duration_sec": 4.2,
+      "scene_pause_ms": 700,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர். தினமும் அறிய பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar. Dhinamum ariya pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

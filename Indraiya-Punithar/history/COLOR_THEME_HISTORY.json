@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "policy": "Never reuse a previously used daily colour theme.",
+  "used_themes": [
+    {
+      "date": "2026-12-26",
+      "saint": "ST. STEPHEN",
+      "theme_id": "royal_sapphire_gold",
+      "name": "Royal Sapphire & Antique Gold",
+      "primary": "#103260",
+      "accent": "#D8B25E",
+      "ivory": "#FCFAF5"
+    },
+    {
+      "date": "2026-12-28",
+      "saint": "HOLY INNOCENTS",
+      "theme_id": "burgundy_champagne",
+      "name": "Burgundy & Champagne",
+      "primary": "#6E182B",
+      "accent": "#E6CFA3",
+      "ivory": "#FCF9F6"
+    },
+    {
+      "date": "2026-12-29",
+      "saint": "ST. THOMAS BECKET",
+      "theme_id": "emerald_gold",
+      "name": "Emerald Green & Gold",
+      "primary": "#0F4C3A",
+      "accent": "#DDB85C",
+      "ivory": "#FAFBF7"
+    }
+  ]
+}

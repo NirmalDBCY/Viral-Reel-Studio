@@ -1,0 +1,40 @@
+# On-Screen Tamil & Editorial Copy — Pope Saint Felix I (2026-12-30)
+
+## Opening Poster (Scene 1) & Closing Poster (Scene 6)
+- Feast Badge: DECEMBER 30 • POPE
+- Saint Name (EN): ST. FELIX I
+- Years Display: 274 AD  *(birth year unknown — left blank, never "Unknown")*
+- Role Line (EN): BISHOP OF ROME • POPE (269–274)
+- Bottom Tamil Title: இன்றைய புனிதர்
+- Closing CTA (Tamil, no bullet glyph): தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்
+
+## Scene Subtitles (Tamil Unicode — Noto Sans Tamil / HarfBuzz)
+1. Scene 1 (Opening):
+   இன்றைய புனிதர் — புனித முதலாம் பெலிக்ஸ் திருத்தந்தை
+
+2. Scene 2 (Rome 269 • Ivory):
+   மூன்றாம் நூற்றாண்டில் உரோமைத் திருச்சபையை அமைதியுடன் வழிநடத்திய திருத்தந்தை இவர்.
+   - Kicker: BISHOP OF ROME • 269–274 AD
+   - Hero EN: Calm in *Leadership.*
+
+3. Scene 3 (Defending Truth • Accent Dot-Grid):
+   இயேசு கிறிஸ்துவின் இறைத்தன்மையைப் பற்றித் தவறான கருத்துகள் பரவிய காலத்தில், உண்மையைத் தெளிவுடன் பாதுகாத்தார்.
+   - Kicker: DEFENDING THE FAITH
+   - Hero EN: Guard the *Truth.*
+
+4. Scene 4 (Reverence for Martyrs • Dark Dramatic):
+   மறைசாட்சிகளின் தியாகத்தை மதித்து, நம்பிக்கையுடன் வாழ உறுதியான தலைவராக இருந்தார்.
+   - Kicker: ROMAN CATACOMBS • 3RD CENTURY
+   - Hero EN: Honour the *Faithful.*
+
+5. Scene 5 (Spiritual Lesson • Ivory):
+   கலக்கமான காலங்களில் கூட அமைதியாக உண்மையின் பக்கம் நிற்பதே உண்மையான விசுவாசம்.
+   - Kicker: SPIRITUAL LESSON
+   - Hero EN: Truth with *Peace.*
+
+6. Scene 6 (Closing):
+   இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்
+
+## Clean Artwork Rule
+- Zero image credits, museum names, or "Public Domain" labels rendered on frames.
+- All source and license records kept privately in `assets/asset_licenses.json`.

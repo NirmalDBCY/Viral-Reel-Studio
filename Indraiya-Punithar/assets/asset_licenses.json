@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-26",
+  "saint": "Saint Stephen, Protomartyr",
+  "assets": [
+    {
+      "filename": "saint_images/stephen_hero_portrait.jpg",
+      "description": "Solo classical Renaissance-inspired oil painting portrait of Saint Stephen in royal sapphire blue and antique gold dalmatic",
+      "source": "AI-generated original sacred illustration (Gemini image generation, no third-party copyright)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "Scene 1 (Opening Preview)",
+        "Scene 6 (Closing Poster)",
+        "output/preview/saint_preview.png"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_00_portrait_falco.jpg",
+      "description": "Ordination of Saint Stephen as Deacon by Onofre Falcó (16th century, Museo del Prado)",
+      "source": "Wikimedia Commons — File:Onofre Falcó-san Esteban-Prado.jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Scene 3a (Chosen as Deacon)"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_01_synagogue.jpg",
+      "description": "Saint Stephen in the Synagogue by Juan de Juanes (c. 1562, Museo del Prado)",
+      "source": "Wikimedia Commons — File:San Esteban en la sinagoga (Museo del Prado).jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Scene 3b (Preaching with Wisdom)"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_02_accused.jpg",
+      "description": "Saint Stephen Accused of Blasphemy (pointing to opened heavens) by Juan de Juanes (c. 1562, Museo del Prado)",
+      "source": "Wikimedia Commons — File:San Esteban acusado de blasfemo (Museo del Prado).jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Scene 2 (Introduction — First Martyr)"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_03_martyrdom_prado.jpg",
+      "description": "The Martyrdom of Saint Stephen by Juan de Juanes (c. 1562, Museo del Prado)",
+      "source": "Wikimedia Commons — File:Martirio de San Esteban, de Juan de Juanes (Museo del Prado).jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Scene 4 (Faith & Martyrdom — Dramatic Interlude)"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_04_entombment.jpg",
+      "description": "The Entombment of Saint Stephen by Juan de Juanes (c. 1562, Museo del Prado)",
+      "source": "Wikimedia Commons — File:Joan de Joanes - The Entombment of St Stephen Martyr - WGA12060.jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Scene 5 (Spiritual Lesson & Legacy)"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_05_rembrandt.jpg",
+      "description": "The Stoning of Saint Stephen by Rembrandt (1625, Museum of Fine Arts of Lyon)",
+      "source": "Wikimedia Commons — File:Rembrandt Harmensz. van Rijn 150.jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Archived alternative"
+      ]
+    },
+    {
+      "filename": "saint_images/stephen_06_led_to_martyrdom.jpg",
+      "description": "Saint Stephen Led to Martyrdom by Juan de Juanes (c. 1562, Museo del Prado)",
+      "source": "Wikimedia Commons — File:San Esteban conducido al martirio (Museo del Prado).jpg",
+      "license": "Public domain (PD-Art)",
+      "used_in": [
+        "Archived alternative"
+      ]
+    },
+    {
+      "filename": "background_music/sacred_ambient_d_minor.wav",
+      "description": "Gentle devotional warm pad + cathedral bell harmonic bed synthesized procedurally in Python",
+      "source": "Original procedural synthesis (Indraiya-Punithar/pipeline/music_synth.py)",
+      "license": "100% original / royalty-free / copyright-safe for Instagram Reels",
+      "used_in": [
+        "Full Reel background bed"
+      ]
+    },
+    {
+      "filename": "fonts/InstrumentSerif-Regular.ttf & InstrumentSerif-Italic.ttf",
+      "description": "Editorial serif display font for English saint titles and hero accent words",
+      "source": "Google Fonts (OFL)",
+      "license": "SIL Open Font License 1.1",
+      "used_in": [
+        "On-screen English display titles"
+      ]
+    },
+    {
+      "filename": "/usr/share/fonts/truetype/noto/NotoSerifTamil-*.ttf & NotoSansTamil-*.ttf",
+      "description": "Unicode Tamil serif and sans fonts (Debian/Ubuntu fonts-noto-core package)",
+      "source": "Google Noto Fonts",
+      "license": "SIL Open Font License 1.1",
+      "used_in": [
+        "All Tamil Unicode display titles and subtitles"
+      ]
+    },
+    {
+      "filename": "saint_images/innocents_hero_portrait.jpg",
+      "description": "Original Renaissance-inspired oil painting honoring the Holy Innocents with white lilies and palm fronds",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-28 Scene 1 & Scene 6",
+        "2026-12-28-holy-innocents-preview.png"
+      ]
+    },
+    {
+      "filename": "saint_images/innocents_02_bethlehem.jpg",
+      "description": "Original Old Master oil painting of Bethlehem hills under a starry twilight sky",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-28 Scene 2"
+      ]
+    },
+    {
+      "filename": "saint_images/innocents_03_flight_egypt.jpg",
+      "description": "Rest on the Flight into Egypt classical painting",
+      "source": "Wikimedia Commons — File:Odpoczynek podczas ucieczki do Egiptu.jpg",
+      "license": "Public domain (PD-Art) — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-28 Scene 3a"
+      ]
+    },
+    {
+      "filename": "saint_images/innocents_04_candles.jpg",
+      "description": "Original oil painting of stone chapel altar with vigil candles and white lilies",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-28 Scene 4"
+      ]
+    },
+    {
+      "filename": "saint_images/innocents_05_bloch_children.jpg",
+      "description": "Suffer the Little Children by Carl Heinrich Bloch",
+      "source": "Wikimedia Commons — File:Carl Heinrich Bloch - Suffer the Children.jpg",
+      "license": "Public domain (PD-Art) — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-28 Scene 5"
+      ]
+    },
+    {
+      "filename": "voice_reference/ref_male_temp2_sample.wav",
+      "description": "45-second clean male voice reference extracted from Style-Reference/temp2.mp4",
+      "source": "User-supplied Style-Reference/temp2.mp4",
+      "license": "User reference audio for optional ElevenLabs voice cloning",
+      "used_in": [
+        "Optional voice cloning reference only"
+      ]
+    },
+    {
+      "filename": "saint_images/becket_hero_portrait.jpg",
+      "description": "Original Renaissance-inspired oil portrait of St. Thomas Becket in emerald & gold episcopal vestments",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-29 Scene 1 & Scene 6"
+      ]
+    },
+    {
+      "filename": "saint_images/becket_02_cathedral.jpg",
+      "description": "Original Gothic Canterbury Cathedral interior twilight oil painting",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-29 Scene 2"
+      ]
+    },
+    {
+      "filename": "saint_images/becket_03_poor.jpg",
+      "description": "Original oil painting depicting St. Thomas Becket serving the poor",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-29 Scene 3a"
+      ]
+    },
+    {
+      "filename": "saint_images/becket_04_prayer.jpg",
+      "description": "Original peaceful prayer vigil oil painting of archbishop in cathedral chapel",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-29 Scene 4"
+      ]
+    },
+    {
+      "filename": "saint_images/becket_05_candle.jpg",
+      "description": "Original oil painting of single vigil candle marking St. Thomas Becket's shrine",
+      "source": "AI-generated original sacred illustration (Gemini image generation)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2026-12-29 Scene 5"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_hero_statue.jpg",
+      "description": "Baroque niche statue of Pope Saint Felix I (source file; cropped cleanly into felix_hero_cropped.jpg without pedestal inscription)",
+      "source": "Wikimedia Commons — Statue of Pope St. Felix I (archived source)",
+      "license": "CC BY-SA 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "Cropped source for 2026-12-30 Scene 1 & Scene 6"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_hero_cropped.jpg",
+      "description": "Clean portrait crop of Pope Saint Felix I statue inside baroque stone niche",
+      "source": "Derivative crop of felix_hero_statue.jpg (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-30 Scene 1 (Opening Preview)",
+        "2026-12-30 Scene 6 (Closing Poster)",
+        "2026-12-30-pope-saint-felix-i-preview.png"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_02_basilica.jpg",
+      "description": "Interior nave of the Basilica of Saint Paul Outside the Walls, Rome",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-30 Scene 2 (Rome 269–274)"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_03_mosaic.jpg",
+      "description": "Golden apse mosaic of Christ enthroned with Apostles, Basilica of St. Paul Outside the Walls, Rome",
+      "source": "Wikimedia Commons",
+      "license": "CC BY 2.5 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-30 Scene 3 (Defending the Faith)"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_04_catacomb.jpg",
+      "description": "Early Christian Roman catacomb orante praying fresco",
+      "source": "Wikimedia Commons",
+      "license": "Public domain — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-30 Scene 4 (Honouring the Faithful)"
+      ]
+    },
+    {
+      "filename": "saint_images/felix_05_stpeter.jpg",
+      "description": "Dome of St. Peter's Basilica, Vatican City, Rome",
+      "source": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-30 Scene 5 (Spiritual Lesson)"
+      ]
+    },
+    {
+      "filename": "background_music/2026-12-30_bach_air_strings_pd.mp3",
+      "description": "J.S. Bach — Air on the G String performed by the United States Air Force Strings (slow real acoustic strings)",
+      "source": "Wikimedia Commons — US Air Force Band recording",
+      "license": "Public domain (US Government work, copyright-free for Instagram Reels)",
+      "used_in": [
+        "2026-12-30 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
+      ]
+    }
+  ]
+}

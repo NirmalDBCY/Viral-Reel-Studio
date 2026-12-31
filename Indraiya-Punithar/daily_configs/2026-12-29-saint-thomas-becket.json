@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "date": "2026-12-29",
+    "slug": "saint-thomas-becket",
+    "saint_name_en": "ST. THOMAS BECKET",
+    "saint_name_ta": "புனித தாமஸ் பெக்கெட்",
+    "feast_badge": "DECEMBER 29 • MEMORIAL",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "c. 1118 – 1170",
+    "role_en": "BISHOP & MARTYR • CANTERBURY",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "emerald_gold",
+    "music_key_shift": 2
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/becket_hero_portrait.jpg",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 380,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், புனித தாமஸ் பெக்கெட்.",
+          "tts_thanglish": "Inraiya punithar, Punitha Thomas Becket.",
+          "subtitle_tamil": "இன்றைய புனிதர் — புனித தாமஸ் பெக்கெட்",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02_cathedral",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/becket_02_cathedral.jpg",
+      "kicker": "ARCHBISHOP OF CANTERBURY",
+      "hero_en": "Stand for *Justice.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "இங்கிலாந்தின் கேன்டர்பரி பேராயராக இருந்த இவர், நீதிக்காகவும் திருச்சபையின் சுதந்திரத்திற்காகவும் துணிவுடன் நின்றார்.",
+          "tts_thanglish": "England-in Canterbury peraayaraaga irundha ivar, neethikkaagavum Thiruchabaiyin sudhandhirathirkaagavum thunivudan nindraar.",
+          "subtitle_tamil": "நீதிக்காகவும் திருச்சபையின் சுதந்திரத்திற்காகவும் துணிவுடன் நின்ற பேராயர் இவர்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03a_service",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/becket_03_poor.jpg",
+      "kicker": "TRANSFORMATION • 1162",
+      "hero_en": "Humble in *Service.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": -0.02,
+      "pan_y": -0.015,
+      "anchor_x": 0.48,
+      "anchor_y": 0.50,
+      "scene_pause_ms": 300,
+      "cues": [
+        {
+          "tts_tamil": "மன்னரின் நெருக்கமான நண்பராக இருந்தாலும், பேராயரான பின் எளிய வாழ்க்கை வாழ்ந்து ஏழைகளுக்குச் சேவை செய்தார்.",
+          "tts_thanglish": "Mannarin nerukkamana nanbaraaga irundhaalum, peraayaraana pin eliya vaazhkkai vaazhndhu ezhaigalukku sevai seidhaar.",
+          "subtitle_tamil": "பேராயரான பின் எளிய வாழ்க்கை வாழ்ந்து ஏழைகளுக்குச் சேவை செய்தார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_04_prayer",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/becket_04_prayer.jpg",
+      "kicker": "DECEMBER 29, 1170 • CANTERBURY",
+      "hero_en": "Unbroken *Faith.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.09,
+      "pan_x": 0.0,
+      "pan_y": -0.025,
+      "anchor_x": 0.52,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "அரசரின் அழுத்தத்திற்குப் பணியாமல் உண்மையுடன் நின்றதால், ஆயிரத்து நூற்று எழுபதாம் ஆண்டு ஆலயத்திலேயே கொல்லப்பட்டார்.",
+          "tts_thanglish": "Arasarin azhuththathukku paniyaamal unmaiyudan nindraal, 1170 December 29 anru aalayathilaye kollappattaar.",
+          "subtitle_tamil": "அரசரின் அழுத்தத்திற்குப் பணியாமல் உண்மையுடன் நின்றதால் 1170-இல் ஆலயத்திலேயே கொல்லப்பட்டார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/becket_05_candle.jpg",
+      "kicker": "SPIRITUAL LESSON",
+      "hero_en": "Truth over *Power.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.60,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "உலகின் பதவிகளைவிட, இறைவனின் உண்மைக்குத் துணிவுடன் நிற்பதே உண்மையான பெருமை என்பதை இவர் வாழ்வு கற்றுத் தருகிறது.",
+          "tts_thanglish": "Ulagin padhavigalaivida, Iraivanin unmaikku thunivudan nirpadhe unmaiyaana perumai enbadhai ivar vaazhvu katru tharugiradhu.",
+          "subtitle_tamil": "உலகின் பதவிகளைவிட இறைவனின் உண்மைக்குத் துணிவுடன் நிற்பதே உண்மையான பெருமை.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/becket_hero_portrait.jpg",
+      "min_duration_sec": 4.2,
+      "scene_pause_ms": 700,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர். தினமும் அறிய பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar. Dhinamum ariya pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

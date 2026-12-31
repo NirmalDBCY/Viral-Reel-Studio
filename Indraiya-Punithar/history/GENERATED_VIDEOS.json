@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "videos": [
+    {
+      "date": "2026-12-26",
+      "slug": "saint-stephen",
+      "saint": "ST. STEPHEN",
+      "theme_id": "royal_sapphire_gold",
+      "voice_id": "ta-IN-PallaviNeural",
+      "duration_sec": 38.092,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_path": "output/videos/2026-12-26-saint-stephen.mp4",
+      "preview_path": "output/previews/2026-12-26-saint-stephen-preview.png",
+      "srt_path": "output/subtitles/2026-12-26-subtitles.srt"
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "holy-innocents",
+      "saint": "HOLY INNOCENTS",
+      "theme_id": "burgundy_champagne",
+      "voice_id": "ta-IN-ValluvarNeural",
+      "duration_sec": 43.781,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_path": "output/videos/2026-12-28-holy-innocents.mp4",
+      "preview_path": "output/previews/2026-12-28-holy-innocents-preview.png",
+      "srt_path": "output/subtitles/2026-12-28-subtitles.srt"
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "saint-thomas-becket",
+      "saint": "ST. THOMAS BECKET",
+      "theme_id": "emerald_gold",
+      "voice_id": "ta-SG-VenbaNeural",
+      "duration_sec": 39.058,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_path": "output/videos/2026-12-29-saint-thomas-becket.mp4",
+      "preview_path": "output/previews/2026-12-29-saint-thomas-becket-preview.png",
+      "srt_path": "output/subtitles/2026-12-29-subtitles.srt"
+    }
+  ]
+}

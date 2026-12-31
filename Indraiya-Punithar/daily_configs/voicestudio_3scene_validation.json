@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "slug": "voicestudio-3scene-validation",
+    "saint_name_en": "ST. FELIX I",
+    "saint_name_ta": "புனித முதலாம் பெலிக்ஸ்",
+    "feast_badge": "VOICESTUDIO VALIDATION",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "274 AD",
+    "role_en": "TAMIL FEMALE DEVOTIONAL TEST",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "deep_purple_silver",
+    "music_file": "background_music/2026-12-30_bach_air_strings_pd.mp3",
+    "music_track_id": "validation_bach_air_strings",
+    "music_title": "J.S. Bach — Air on the G String (US Air Force Strings)",
+    "music_license": "Public domain"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/felix_hero_cropped.jpg",
+      "min_duration_sec": 3.5,
+      "scene_pause_ms": 350,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், புனித முதலாம் பெலிக்ஸ் திருத்தந்தை.",
+          "tts_thanglish": "Inraiya punithar, Punitha Mudhalaam Felix Thiruthandhai.",
+          "subtitle_tamil": "இன்றைய புனிதர் — புனித முதலாம் பெலிக்ஸ் திருத்தந்தை",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/felix_03_mosaic.jpg",
+      "kicker": "SPIRITUAL LESSON",
+      "hero_en": "Truth with *Peace.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.07,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "கலக்கமான காலங்களில் கூட, அமைதியாக உண்மையின் பக்கம் நிற்பதே உண்மையான விசுவாசம்.",
+          "tts_thanglish": "Kalakkamana kaalangalil kooda, amaithiyaaga unmaiyin pakkam nirpadhe unmaiyaana visuvaasam.",
+          "subtitle_tamil": "கலக்கமான காலங்களில் கூட அமைதியாக உண்மையின் பக்கம் நிற்பதே உண்மையான விசுவாசம்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/felix_hero_cropped.jpg",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 600,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர். தினமும் அறிய பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar. Dhinamum ariya pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

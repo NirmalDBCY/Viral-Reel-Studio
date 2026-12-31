@@ -23,3 +23,17 @@ Assets/cache/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# VoiceStudio runtime data, model weights, and generated audio (never commit)
+Indraiya-Punithar/output/audio/
+Indraiya-Punithar/output/videos/
+Indraiya-Punithar/voicestudio/data/
+Indraiya-Punithar/voicestudio/models/
+*.gguf
+*.safetensors
+*.onnx
+*.ckpt
+*.pt
+*.pth
+.tts_cache_*/
+
