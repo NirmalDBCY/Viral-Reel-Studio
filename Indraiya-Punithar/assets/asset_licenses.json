@@ -324,6 +324,62 @@
       "used_in": [
         "2026-12-31 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
       ]
+    },
+    {
+      "filename": "saint_images/mary_hero_bouguereau.jpg",
+      "description": "Song of the Angels (1881) by William-Adolphe Bouguereau",
+      "source": "Wikimedia Commons — File:William-Adolphe Bouguereau (1825-1905) - Song of the Angels (1881).jpg",
+      "license": "Public domain — private record only, NOT shown on video",
+      "used_in": [
+        "2027-01-01 Scene 1 (Opening Preview)",
+        "2027-01-01 Scene 6 (Closing Poster)",
+        "2027-01-01-mary-mother-of-god-preview.png"
+      ]
+    },
+    {
+      "filename": "saint_images/mary_02_virgin_angels.jpg",
+      "description": "The Virgin with Angels (1900) by William-Adolphe Bouguereau",
+      "source": "Wikimedia Commons — File:William-Adolphe Bouguereau The Virgin With Angels.jpg",
+      "license": "Public domain — private record only, NOT shown on video",
+      "used_in": [
+        "2027-01-01 Scene 2 (Mother of God)"
+      ]
+    },
+    {
+      "filename": "saint_images/mary_03_prayer.jpg",
+      "description": "The Virgin in Prayer by Giovanni Battista Salvi da Sassoferrato",
+      "source": "Wikimedia Commons (via Wikipedia lead)",
+      "license": "Public domain — private record only, NOT shown on video",
+      "used_in": [
+        "2027-01-01 Scene 4 (Kept in her Heart)"
+      ]
+    },
+    {
+      "filename": "saint_images/mary_04_ephesus.jpg",
+      "description": "Council of Ephesus (431 AD) mosaic depicting Mary as Theotokos",
+      "source": "Wikimedia Commons (via Wikipedia lead)",
+      "license": "Public domain / Basilica mosaic — private record only, NOT shown on video",
+      "used_in": [
+        "2027-01-01 Scene 3 (Council of Ephesus)"
+      ]
+    },
+    {
+      "filename": "saint_images/mary_05_smm.jpg",
+      "description": "Papal Basilica of Santa Maria Maggiore, Rome",
+      "source": "Wikimedia Commons (via Wikipedia lead)",
+      "license": "CC BY-SA — private record only, NOT shown on video",
+      "used_in": [
+        "2027-01-01 Scene 5 (World Day of Peace)"
+      ]
+    },
+    {
+      "filename": "background_music/2027-01-01_beethoven_moonlight_adagio_pd.mp3",
+      "description": "Ludwig van Beethoven — Piano Sonata No. 14 'Moonlight', Op. 27 No. 2, I. Adagio sostenuto",
+      "source": "Wikimedia Commons — File:Ludwig van Beethoven - sonata no. 14 in c sharp minor 'moonlight', op. 27 no. 2 - i. adagio sostenuto.ogg",
+      "license": "Public domain (copyright-free for Instagram Reels)",
+      "used_in": [
+        "2027-01-01 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
+      ]
     }
   ]
 }

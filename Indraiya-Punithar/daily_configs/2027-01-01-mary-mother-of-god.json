@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "date": "2027-01-01",
+    "slug": "mary-mother-of-god",
+    "saint_name_en": "MARY, MOTHER OF GOD",
+    "saint_name_ta": "தூய மரியா, இறைவனின் தாய்",
+    "feast_badge": "JANUARY 1 • SOLEMNITY",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "",
+    "role_en": "OCTAVE OF CHRISTMAS • WORLD DAY OF PEACE",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "midnight_ivory",
+    "voice_mode": "odd_date_young_duet",
+    "voices": {
+      "young_female": {
+        "profile_id": "fa545b6c",
+        "instruct": "female, young adult, moderate pitch, indian accent",
+        "seed": 101
+      },
+      "young_male": {
+        "profile_id": "3884cb4d",
+        "instruct": "male, young adult, moderate pitch, indian accent",
+        "seed": 202
+      }
+    },
+    "music_file": "background_music/2027-01-01_beethoven_moonlight_adagio_pd.mp3",
+    "music_track_id": "beethoven_moonlight_adagio_pd",
+    "music_title": "Ludwig van Beethoven — Moonlight Sonata Op. 27 No. 2, I. Adagio sostenuto",
+    "music_license": "Public domain"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/mary_hero_bouguereau.jpg",
+      "voice_role": "young_female",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 380,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், தூய மரியா, இறைவனின் தாய்.",
+          "tts_thanglish": "Inraiya punithar, Thooya Mariya, Iraivanin Thaai.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தூய மரியா, இறைவனின் தாய்",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02_solemnity",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/mary_02_virgin_angels.jpg",
+      "voice_role": "young_male",
+      "kicker": "JANUARY 1 • SOLEMNITY",
+      "hero_en": "Mother of *God.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.07,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.30,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "புதிய ஆண்டின் முதல் நாளில், இயேசு கிறிஸ்துவின் தாயான அன்னை மரியாவைத் திருச்சபை பெருமகிழ்வுடன் கொண்டாடுகிறது.",
+          "tts_thanglish": "Pudhiya aandin mudhal naalil, Yesu Kristhuvin thaayana Annai Mariyaavai thiruchabai perumagizhvudan kondaadugiradhu.",
+          "subtitle_tamil": "புதிய ஆண்டின் முதல் நாளில், அன்னை மரியாவைத் திருச்சபை பெருமகிழ்வுடன் கொண்டாடுகிறது.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03_ephesus",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/mary_04_ephesus.jpg",
+      "voice_role": "young_female",
+      "kicker": "COUNCIL OF EPHESUS • 431 AD",
+      "hero_en": "Holy *Theotokos.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.02,
+      "pan_y": -0.015,
+      "anchor_x": 0.35,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "நானூற்று முப்பத்தோராம் ஆண்டில் கூடிய எபேசஸ் சங்கம், மரியாவை உண்மையிலேயே இறைவனின் தாய் என்று அறிவித்தது.",
+          "tts_thanglish": "Naanootru muppaththoram aandil koodiya Ephesus sangam, Mariyaavai unmaiyileye Iraivanin Thaai enru ariviththadhu.",
+          "subtitle_tamil": "எபேசஸ் சங்கம் (431) மரியாவை உண்மையிலேயே இறைவனின் தாய் என்று அறிவித்தது.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_04_prayer",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/mary_03_prayer.jpg",
+      "voice_role": "young_male",
+      "kicker": "LUKE 2:19",
+      "hero_en": "Kept in her *Heart.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.38,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "இடையர்கள் சொன்ன அதிசய வார்த்தைகளை எல்லாம், அன்னை மரியா தன் உள்ளத்தில் அமைதியாகக் காத்துச் சிந்தித்தார்.",
+          "tts_thanglish": "Idaiyargal sonna adhisaya vaarththaigalai ellaam, Annai Mariya than ullaththil amaithiyaaga kaaththu sindhiththaar.",
+          "subtitle_tamil": "இடையர்கள் சொன்ன வார்த்தைகளை அன்னை மரியா தன் உள்ளத்தில் அமைதியாகக் காத்துச் சிந்தித்தார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_05_peace",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/mary_05_smm.jpg",
+      "voice_role": "young_female",
+      "kicker": "WORLD DAY OF PEACE",
+      "hero_en": "Begin in *Peace.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "இந்தப் புதிய ஆண்டை, அன்னையின் தாழ்ச்சியுடனும் இறைவனின் அமைதியுடனும் நம்பிக்கையோடு தொடங்குவோம்.",
+          "tts_thanglish": "Indha pudhiya aandai, Annaiyin thaazhchiyudanum Iraivanin amaithiyudanum nambikkaiyodu thodanguvom.",
+          "subtitle_tamil": "இந்தப் புதிய ஆண்டை அன்னையின் தாழ்ச்சியுடனும் இறைவனின் அமைதியுடனும் தொடங்குவோம்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/mary_hero_bouguereau.jpg",
+      "voice_role": "young_male",
+      "min_duration_sec": 4.2,
+      "scene_pause_ms": 700,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், தினமும் அறிய எங்களைப் பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar, dhinamum ariya engalai pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

@@ -52,6 +52,19 @@
       "video_path": "output/videos/2026-12-31-pope-saint-sylvester-i.mp4",
       "preview_path": "output/previews/2026-12-31-pope-saint-sylvester-i-preview.png",
       "srt_path": "output/subtitles/2026-12-31-subtitles.srt"
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "mary-mother-of-god",
+      "saint": "MARY, MOTHER OF GOD",
+      "theme_id": "midnight_ivory",
+      "voice_id": "fa545b6c+3884cb4d",
+      "duration_sec": 37.232,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_path": "output/videos/2027-01-01-mary-mother-of-god.mp4",
+      "preview_path": "output/previews/2027-01-01-mary-mother-of-god-preview.png",
+      "srt_path": "output/subtitles/2027-01-01-subtitles.srt"
     }
   ]
 }

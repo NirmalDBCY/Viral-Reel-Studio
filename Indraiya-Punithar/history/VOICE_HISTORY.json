@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "policy": "Never reuse a VoiceStudio profile_id across videos unless explicitly instructed. Even dates: unique young female. Odd dates: unique young female + unique young male alternating by scene.",
+  "used_voices": [
+    {
+      "date": "2026-12-31",
+      "saint": "ST. SYLVESTER I",
+      "provider": "voicestudio",
+      "profile_id": "6825ed9b",
+      "name": "Indraiya Punithar Devotional Tamil",
+      "gender": "female",
+      "age": "middle-aged",
+      "pitch": "low pitch",
+      "accent": "indian accent",
+      "seed": 42,
+      "role": "single_narrator"
+    },
+    {
+      "date": "2027-01-01",
+      "saint": "MARY, MOTHER OF GOD",
+      "provider": "voicestudio",
+      "profile_id": "fa545b6c",
+      "name": "Indraiya Punithar Young Female 2027-01-01",
+      "gender": "female",
+      "age": "young adult",
+      "pitch": "moderate pitch",
+      "accent": "indian accent",
+      "seed": 101,
+      "role": "odd_date_young_duet"
+    },
+    {
+      "date": "2027-01-01",
+      "saint": "MARY, MOTHER OF GOD",
+      "provider": "voicestudio",
+      "profile_id": "3884cb4d",
+      "name": "Indraiya Punithar Young Male 2027-01-01",
+      "gender": "male",
+      "age": "young adult",
+      "pitch": "moderate pitch",
+      "accent": "indian accent",
+      "seed": 202,
+      "role": "odd_date_young_duet"
+    }
+  ]
+}

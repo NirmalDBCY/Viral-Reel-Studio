@@ -1,0 +1,89 @@
+# Cloud-based daily scheduler for Indraiya Punithar (4:00 PM IST = 10:30 AM UTC).
+# Storage policy: Google Drive ONLY. NEVER commits or pushes MP4/WAV files to GitHub.
+#
+# Activation prerequisites (Repository -> Settings -> Secrets and variables -> Actions):
+#   - GDRIVE_FOLDER_ID         (15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe)
+#   - GDRIVE_SERVICE_ACCOUNT   (or OAuth token JSON for rclone/gdrive upload)
+#   - VOICESTUDIO_URL & OMNIVOICE_API_KEY (for a reachable remote VoiceStudio server),
+#     OR SARVAM_API_KEY (for cloud Tamil narration)
+#
+# Runs safely with explicit skip notices until secrets are configured — never fails loudly
+# or pushes videos to GitHub.
+
+name: Daily Indraiya Punithar (4 PM IST)
+
+on:
+  schedule:
+    # 10:30 UTC == 16:00 IST (Asia/Kolkata has no Daylight Saving Time)
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Target date (YYYY-MM-DD), defaults to tomorrow IST'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indraiya-punithar-daily
+  cancel-in-progress: false
+
+jobs:
+  generate-and-upload-drive:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata
+    steps:
+      - name: Checkout source code only (no video commits)
+        uses: actions/checkout@v4
+        with:
+          ref: feat/voicestudio-tamil-devotional
+
+      - name: Compute target date in Asia/Kolkata (IST)
+        id: meta
+        run: |
+          if [ -n "${{ inputs.target_date }}" ]; then
+            TARGET_DATE="${{ inputs.target_date }}"
+          else
+            TARGET_DATE="$(TZ=Asia/Kolkata date -d 'tomorrow' +%F)"
+          fi
+          echo "target_date=$TARGET_DATE" >> "$GITHUB_OUTPUT"
+          echo "Now IST: $(TZ=Asia/Kolkata date) | Target: $TARGET_DATE"
+
+      - name: Check required cloud secrets (Drive-only policy)
+        id: check
+        env:
+          HAS_DRIVE: ${{ secrets.GDRIVE_CREDENTIALS_JSON != '' }}
+          HAS_TTS: ${{ (secrets.VOICESTUDIO_URL != '' && secrets.OMNIVOICE_API_KEY != '') || secrets.SARVAM_API_KEY != '' }}
+        run: |
+          echo "has_drive=$HAS_DRIVE" >> "$GITHUB_OUTPUT"
+          echo "has_tts=$HAS_TTS" >> "$GITHUB_OUTPUT"
+          if [ "$HAS_DRIVE" != "true" ] || [ "$HAS_TTS" != "true" ]; then
+            echo "::notice::Cloud workflow is ready and held safely. Add GDRIVE_CREDENTIALS_JSON and a reachable TTS secret (VOICESTUDIO_URL+OMNIVOICE_API_KEY or SARVAM_API_KEY) to enable hands-off daily rendering."
+          fi
+
+      - name: Setup Python & FFmpeg
+        if: steps.check.outputs.has_drive == 'true' && steps.check.outputs.has_tts == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install system dependencies
+        if: steps.check.outputs.has_drive == 'true' && steps.check.outputs.has_tts == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core
+          pip install -q pillow numpy soundfile librosa scipy requests
+
+      - name: Run daily generation & Drive-only upload
+        if: steps.check.outputs.has_drive == 'true' && steps.check.outputs.has_tts == 'true'
+        env:
+          VOICESTUDIO_URL: ${{ secrets.VOICESTUDIO_URL }}
+          OMNIVOICE_API_KEY: ${{ secrets.OMNIVOICE_API_KEY }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          GDRIVE_FOLDER_ID: ${{ secrets.GDRIVE_FOLDER_ID }}
+        run: |
+          echo "Running daily runner for ${{ steps.meta.outputs.target_date }} (Drive-only; GitHub video push disabled)"
+          python3 Indraiya-Punithar/pipeline/daily_runner.py --date "${{ steps.meta.outputs.target_date }}"

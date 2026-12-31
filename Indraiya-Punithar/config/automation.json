@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-31",
+  "storage_policy": {
+    "drive_only_video_storage": true,
+    "drive_folder_name": "Indraiya Punithar",
+    "drive_folder_id": "15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
+    "drive_folder_url": "https://drive.google.com/drive/folders/15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
+    "github_video_upload_enabled": false,
+    "github_video_upload_note": "HELD and DISABLED per user instruction (2026-12-31). Existing download-* branches are preserved untouched. Do not commit, push, or upload MP4/WAV files to GitHub unless explicitly reactivated by the user."
+  },
+  "schedule": {
+    "timezone": "Asia/Kolkata",
+    "local_time": "16:00",
+    "utc_cron": "30 10 * * *",
+    "ist_cron": "0 16 * * *",
+    "start_date": "2027-01-01",
+    "target_offset_days": 1,
+    "deduplicate_by_date": true
+  },
+  "voice_pool_policy": {
+    "unique_per_video": true,
+    "never_reuse_without_override": true,
+    "even_dates": {
+      "mode": "single",
+      "roles": ["young_female"],
+      "age": "young adult",
+      "genders": ["female"]
+    },
+    "odd_dates": {
+      "mode": "duet_alternating_scenes",
+      "roles": ["young_female", "young_male"],
+      "age": "young adult",
+      "genders": ["female", "male"]
+    },
+    "default_language": "ta",
+    "script_mode": "tamil",
+    "banned_voice_ids": [
+      "ta-IN-PallaviNeural",
+      "ta-SG-VenbaNeural"
+    ]
+  }
+}

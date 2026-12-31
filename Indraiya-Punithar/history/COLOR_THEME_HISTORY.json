@@ -37,6 +37,15 @@
       "primary": "#0F4C5C",
       "accent": "#E0A955",
       "ivory": "#F9FBFA"
+    },
+    {
+      "date": "2027-01-01",
+      "saint": "MARY, MOTHER OF GOD",
+      "theme_id": "midnight_ivory",
+      "name": "Midnight Blue & Ivory",
+      "primary": "#152342",
+      "accent": "#EFE5CF",
+      "ivory": "#FCFAF7"
     }
   ]
 }
