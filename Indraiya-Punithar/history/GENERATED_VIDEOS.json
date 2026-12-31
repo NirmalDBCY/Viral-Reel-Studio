@@ -51,7 +51,10 @@
       "fps": 30,
       "video_path": "output/videos/2026-12-31-pope-saint-sylvester-i.mp4",
       "preview_path": "output/previews/2026-12-31-pope-saint-sylvester-i-preview.png",
-      "srt_path": "output/subtitles/2026-12-31-subtitles.srt"
+      "srt_path": "output/subtitles/2026-12-31-subtitles.srt",
+      "drive_uploaded": true,
+      "drive_video_id": "1cs5xYUQMvDxikPbeYebNouBhptVxQvZ3",
+      "drive_preview_id": "1bnUp2iluuVmzvXaVWkAzmgS0icHMrQ1p"
     },
     {
       "date": "2027-01-01",
@@ -64,7 +67,10 @@
       "fps": 30,
       "video_path": "output/videos/2027-01-01-mary-mother-of-god.mp4",
       "preview_path": "output/previews/2027-01-01-mary-mother-of-god-preview.png",
-      "srt_path": "output/subtitles/2027-01-01-subtitles.srt"
+      "srt_path": "output/subtitles/2027-01-01-subtitles.srt",
+      "drive_uploaded": true,
+      "drive_video_id": "1eEWz8n8ZsIQ5zj0X6vpzdHKePDuJUXdS",
+      "drive_preview_id": "1U0iSRO2JChLj3LLUOSQB_80Cv0MEgWg_"
     }
   ]
 }
