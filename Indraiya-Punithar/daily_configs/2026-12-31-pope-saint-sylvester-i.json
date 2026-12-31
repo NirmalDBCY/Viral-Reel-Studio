@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "date": "2026-12-31",
+    "slug": "pope-saint-sylvester-i",
+    "saint_name_en": "ST. SYLVESTER I",
+    "saint_name_ta": "புனித முதலாம் சில்வெஸ்டர்",
+    "feast_badge": "DECEMBER 31 • POPE",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "years_display": "335 AD",
+    "role_en": "BISHOP OF ROME • POPE (314–335)",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "teal_warm_gold",
+    "music_file": "background_music/2026-12-31_satie_gymnopedie_no1_pd.mp3",
+    "music_track_id": "satie_gymnopedie_no1_laucke_pd",
+    "music_title": "Erik Satie — Gymnopédie No. 1 (Michael Laucke, Acoustic Guitar)",
+    "music_license": "Public domain"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/sylvester_hero.jpg",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 380,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், புனித முதலாம் சில்வெஸ்டர் திருத்தந்தை.",
+          "tts_thanglish": "Inraiya punithar, Punitha Mudhalaam Sylvester Thiruthandhai.",
+          "subtitle_tamil": "இன்றைய புனிதர் — புனித முதலாம் சில்வெஸ்டர் திருத்தந்தை",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_02_peace",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/sylvester_02_lateran_nave.jpg",
+      "kicker": "BISHOP OF ROME • 314–335 AD",
+      "hero_en": "Shepherd of *Peace.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "நான்காம் நூற்றாண்டில், கிறிஸ்தவர்கள் துன்புறுத்தலிலிருந்து விடுதலை பெற்ற காலத்தில், உரோமைத் திருச்சபையை அமைதியுடன் வழிநடத்தினார்.",
+          "tts_thanglish": "Naangaam nootraandil, Kristhavargal thunburuthalilirundhu vidudhalai petra kaalaththil, Romai Thiruchabaiyai amaithiyudan vazhinadathinaar.",
+          "subtitle_tamil": "கிறிஸ்தவர்கள் துன்புறுத்தலிலிருந்து விடுதலை பெற்ற காலத்தில், திருச்சபையை அமைதியுடன் வழிநடத்தினார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_03_nicaea",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/sylvester_03_nicaea.png",
+      "kicker": "COUNCIL OF NICAEA • 325 AD",
+      "hero_en": "Guard the *Creed.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.44,
+      "scene_pause_ms": 320,
+      "cues": [
+        {
+          "tts_tamil": "இயேசு கிறிஸ்துவின் இறைத்தன்மையை உறுதி செய்த நைசியா திருச்சபைச் சங்கத்திற்கு, தன் பிரதிநிதிகளை அனுப்பி உண்மையைப் பாதுகாத்தார்.",
+          "tts_thanglish": "Yesu Kristhuvin iraiththanmaiyai urudhi seidha Nicaea Thiruchabai sangathirku, than prathinidhigalai anuppi unmaiyai paadhugaaththaar.",
+          "subtitle_tamil": "நைசியா திருச்சபைச் சங்கத்திற்குத் தன் பிரதிநிதிகளை அனுப்பி, கிறிஸ்துவின் இறைத்தன்மையைப் பாதுகாத்தார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_04_lateran",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/sylvester_05_lateran_facade.jpg",
+      "kicker": "ST. JOHN LATERAN • ROME",
+      "hero_en": "Build in *Faith.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.50,
+      "anchor_y": 0.46,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "அமைதியான தலைவராக வாழ்ந்து, புனித யோவான் லாத்தரன் போன்ற ஆலயங்கள் வழியே திருச்சபையை வளர்த்தார்.",
+          "tts_thanglish": "Amaithiyaana thalaivaraaga vaazhndhu, Punitha Yovaan Lateran pondra aalayangal vazhiye thiruchabaiyai valarththaar.",
+          "subtitle_tamil": "அமைதியான தலைவராக வாழ்ந்து, புனித யோவான் லாத்தரன் போன்ற ஆலயங்கள் வழியே திருச்சபையை வளர்த்தார்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/sylvester_06_cloister.jpg",
+      "kicker": "YEAR-END REFLECTION",
+      "hero_en": "Peace through *Change.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.46,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "ஆண்டின் இறுதி நாளில், மாற்றங்கள் வரும் காலங்களிலும் இறைவனின் அமைதியையும் உண்மையையும் உறுதியாகப் பற்றிக்கொள்ள இவர் வாழ்வு அழைக்கிறது.",
+          "tts_thanglish": "Aandin irudhi naalil, maatrangal varum kaalangalilum Iraivanin amaithiyaiyum unmaiyaiyum urudhiyaaga patrikolla ivar vaazhvu azhaikkiradhu.",
+          "subtitle_tamil": "ஆண்டின் இறுதி நாளில், மாற்றங்கள் வரும் காலங்களிலும் இறைவனின் அமைதியையும் உண்மையையும் பற்றிக்கொள்வோம்.",
+          "pause_after_ms": 220
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/sylvester_hero.jpg",
+      "min_duration_sec": 4.2,
+      "scene_pause_ms": 700,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர். தினமும் அறிய பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar. Dhinamum ariya pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# On-Screen Tamil & Editorial Copy — Pope Saint Sylvester I (2026-12-31)
+
+## Opening Poster (Scene 1) & Closing Poster (Scene 6)
+- Feast Badge: DECEMBER 31 • POPE
+- Saint Name (EN): ST. SYLVESTER I
+- Years Display: 335 AD  *(birth year unknown — left blank, never "Unknown")*
+- Role Line (EN): BISHOP OF ROME • POPE (314–335)
+- Bottom Tamil Title: இன்றைய புனிதர்
+- Closing CTA (Tamil, no bullet glyph): தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்
+
+## Scene Subtitles (Tamil Unicode — Noto Sans Tamil / HarfBuzz)
+1. Scene 1 (Opening):
+   இன்றைய புனிதர் — புனித முதலாம் சில்வெஸ்டர் திருத்தந்தை
+
+2. Scene 2 (Peace for the Church • Ivory):
+   கிறிஸ்தவர்கள் துன்புறுத்தலிலிருந்து விடுதலை பெற்ற காலத்தில், திருச்சபையை அமைதியுடன் வழிநடத்தினார்.
+   - Kicker: BISHOP OF ROME • 314–335 AD
+   - Hero EN: Shepherd of *Peace.*
+
+3. Scene 3 (Council of Nicaea • Accent Dot-Grid):
+   நைசியா திருச்சபைச் சங்கத்திற்குத் தன் பிரதிநிதிகளை அனுப்பி, கிறிஸ்துவின் இறைத்தன்மையைப் பாதுகாத்தார்.
+   - Kicker: COUNCIL OF NICAEA • 325 AD
+   - Hero EN: Guard the *Creed.*
+
+4. Scene 4 (Roman Basilicas • Dark Dramatic):
+   அமைதியான தலைவராக வாழ்ந்து, புனித யோவான் லாத்தரன் போன்ற ஆலயங்கள் வழியே திருச்சபையை வளர்த்தார்.
+   - Kicker: ST. JOHN LATERAN • ROME
+   - Hero EN: Build in *Faith.*
+
+5. Scene 5 (New Year Spiritual Lesson • Ivory):
+   ஆண்டின் இறுதி நாளில், மாற்றங்கள் வரும் காலங்களிலும் இறைவனின் அமைதியையும் உண்மையையும் பற்றிக்கொள்வோம்.
+   - Kicker: YEAR-END REFLECTION
+   - Hero EN: Peace through *Change.*
+
+6. Scene 6 (Closing):
+   இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்
+
+## Clean Artwork Rule
+- Zero image credits, museum names, or "Public Domain" labels rendered on frames.
+- All source and license records kept privately in `assets/asset_licenses.json`.

@@ -28,6 +28,15 @@
       "primary": "#0F4C3A",
       "accent": "#DDB85C",
       "ivory": "#FAFBF7"
+    },
+    {
+      "date": "2026-12-31",
+      "saint": "ST. SYLVESTER I",
+      "theme_id": "teal_warm_gold",
+      "name": "Teal & Warm Gold",
+      "primary": "#0F4C5C",
+      "accent": "#E0A955",
+      "ivory": "#F9FBFA"
     }
   ]
 }

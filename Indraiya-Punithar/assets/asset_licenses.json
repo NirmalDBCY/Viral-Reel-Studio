@@ -268,6 +268,62 @@
       "used_in": [
         "2026-12-30 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
       ]
+    },
+    {
+      "filename": "saint_images/sylvester_hero.jpg",
+      "description": "8th-century fresco of Pope Saint Sylvester I from Santa Maria Antiqua, Rome",
+      "source": "Wikimedia Commons — File:Età di paolo I, storie di noè, di giuseppe e cristo in trono tra ss. e padri della chiesa occ.le e or.le, 757-767, 16(cropped).jpg",
+      "license": "CC BY 3.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-31 Scene 1 (Opening Preview)",
+        "2026-12-31 Scene 6 (Closing Poster)",
+        "2026-12-31-pope-saint-sylvester-i-preview.png"
+      ]
+    },
+    {
+      "filename": "saint_images/sylvester_02_lateran_nave.jpg",
+      "description": "Nave and golden coffered ceiling of the Papal Archbasilica of St. John Lateran, Rome",
+      "source": "Wikimedia Commons — File:01 Lateran Basilica Nave.jpg",
+      "license": "CC BY 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-31 Scene 2 (Shepherd of Peace)"
+      ]
+    },
+    {
+      "filename": "saint_images/sylvester_03_nicaea.png",
+      "description": "First Council of Nicaea (325 AD) icon by Michael Damaskinos",
+      "source": "Wikimedia Commons — File:First Council of Nicaea Michael Damaskinos.png",
+      "license": "Public domain — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-31 Scene 3 (Council of Nicaea)"
+      ]
+    },
+    {
+      "filename": "saint_images/sylvester_05_lateran_facade.jpg",
+      "description": "Facade of the Papal Archbasilica of St. John Lateran, Rome",
+      "source": "Wikimedia Commons — File:San Giovanni in Laterano 2021.jpg",
+      "license": "CC BY-SA 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-31 Scene 4 (Build in Faith)"
+      ]
+    },
+    {
+      "filename": "saint_images/sylvester_06_cloister.jpg",
+      "description": "Cloister of the Archbasilica of St. John Lateran, Rome",
+      "source": "Wikimedia Commons — File:06 Lateran Cloister.jpg",
+      "license": "CC BY 4.0 — private record only, NOT shown on video",
+      "used_in": [
+        "2026-12-31 Scene 5 (Year-End Reflection)"
+      ]
+    },
+    {
+      "filename": "background_music/2026-12-31_satie_gymnopedie_no1_pd.mp3",
+      "description": "Erik Satie — Gymnopédie No. 1 performed by Michael Laucke (slow real solo acoustic classical guitar)",
+      "source": "Wikimedia Commons — File:Satie Gymnopedie No 1 performed by Michael Laucke.flac",
+      "license": "Public domain (copyright-free for Instagram Reels)",
+      "used_in": [
+        "2026-12-31 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
+      ]
     }
   ]
 }

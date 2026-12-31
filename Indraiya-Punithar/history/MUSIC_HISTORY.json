@@ -1,5 +1,13 @@
 {
   "schema_version": 1,
   "policy": "Never repeat a previously used background music track. Only use Public Domain / CC0 / copyright-free real slow acoustic instrumental music mixed quietly under narration.",
-  "used_tracks": []
+  "used_tracks": [
+    {
+      "date": "2026-12-31",
+      "saint": "ST. SYLVESTER I",
+      "track_id": "satie_gymnopedie_no1_laucke_pd",
+      "title": "Erik Satie — Gymnopédie No. 1 (Michael Laucke, Acoustic Guitar)",
+      "license": "Public domain"
+    }
+  ]
 }
