@@ -21,6 +21,8 @@
     "local_time": "16:00",
     "utc_cron": "30 10 * * *",
     "ist_cron": "0 16 * * *",
+    "vm_crontab_uses_utc": true,
+    "vm_crontab_note": "Ubuntu Vixie cron ignores CRON_TZ on Etc/UTC host; VM crontab is fixed to 30 10 * * * (4:00 PM IST) with PATH=/opt/antigravity/bin.",
     "start_date": "2027-01-01",
     "target_offset_days": 1,
     "deduplicate_by_date": true
@@ -36,7 +38,8 @@
     "local_time": "16:30",
     "weekday": "Sunday",
     "ist_cron": "30 16 * * 0",
-    "utc_cron": "0 11 * * 0"
+    "utc_cron": "0 11 * * 0",
+    "vm_crontab_uses_utc": true
   },
   "voice_pool_policy": {
     "locked": true,

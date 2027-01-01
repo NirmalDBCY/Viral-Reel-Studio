@@ -380,6 +380,51 @@
       "used_in": [
         "2027-01-01 full Reel background music bed (carved under narration via EQ + sidechain ducking)"
       ]
+    },
+    {
+      "filename": "saint_images/basil_hero_portrait.jpg",
+      "description": "Classical oil painting style portrait of Saint Basil the Great (Bishop of Caesarea)",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-02 Opening Poster, Preview & Closing Poster"
+      ]
+    },
+    {
+      "filename": "saint_images/basil_scriptorium_doctor.jpg",
+      "description": "Classical oil painting style depiction of St. Basil writing theology by oil lamp light",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-02 Scene 2 (Doctor of the Church)"
+      ]
+    },
+    {
+      "filename": "saint_images/basil_cappadocia_monastery.jpg",
+      "description": "Classical oil painting style depiction of 4th-century Cappadocia rock monastery at sunrise",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-02 Scene 3 (Father of Monks)"
+      ]
+    },
+    {
+      "filename": "saint_images/basil_basiliad_charity.jpg",
+      "description": "Classical oil painting style depiction of St. Basil serving poor and sick at the Basiliad",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-02 Scene 4 (The Basiliad • Mercy)"
+      ]
+    },
+    {
+      "filename": "saint_images/basil_mass_subleyras.jpg",
+      "description": "Pierre Subleyras — The Mass of Saint Basil (c. 1746)",
+      "source": "Wikimedia Commons — File:The_Mass_of_Saint_Basil.jpg",
+      "license": "Public domain",
+      "used_in": [
+        "2027-01-02 Scene 5 (Faith & Courage)"
+      ]
     }
   ]
 }

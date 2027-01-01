@@ -46,6 +46,15 @@
       "primary": "#152342",
       "accent": "#EFE5CF",
       "ivory": "#FCFAF7"
+    },
+    {
+      "date": "2027-01-02",
+      "saint": "ST. BASIL THE GREAT",
+      "theme_id": "ochre_espresso",
+      "name": "Deep Espresso & Sacred Ochre",
+      "primary": "#3B2418",
+      "accent": "#DCA950",
+      "ivory": "#FCF9F4"
     }
   ]
 }

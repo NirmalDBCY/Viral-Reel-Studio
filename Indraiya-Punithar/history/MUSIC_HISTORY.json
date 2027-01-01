@@ -15,6 +15,13 @@
       "track_id": "beethoven_moonlight_adagio_pd",
       "title": "Ludwig van Beethoven — Moonlight Sonata Op. 27 No. 2, I. Adagio sostenuto",
       "license": "Public domain"
+    },
+    {
+      "date": "2027-01-02",
+      "saint": "ST. BASIL THE GREAT",
+      "track_id": "bach_air_strings_usaf_pd",
+      "title": "J.S. Bach — Air on the G String (US Air Force Strings)",
+      "license": "Public domain (US Government recording)"
     }
   ]
 }

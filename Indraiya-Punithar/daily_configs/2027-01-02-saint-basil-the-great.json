@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "date": "2027-01-02",
+    "slug": "saint-basil-the-great",
+    "saint_name_en": "ST. BASIL THE GREAT",
+    "saint_name_ta": "புனித பெரிய பசில்",
+    "feast_badge": "JANUARY 2 • MEMORIAL",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "preview_title_en": "INDRAIYA PUNITHAR",
+    "years_display": "c. 329 – 379 AD",
+    "role_en": "BISHOP OF CAESAREA • DOCTOR OF THE CHURCH",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "show_image_credits": false,
+    "theme_id": "ochre_espresso",
+    "voice_mode": "locked_young_female",
+    "voices": {
+      "young_female": {
+        "profile_id": "fa545b6c",
+        "instruct": "female, young adult, moderate pitch, indian accent",
+        "seed": 174
+      }
+    },
+    "music_file": "background_music/2026-12-30_bach_air_strings_pd.mp3",
+    "music_track_id": "bach_air_strings_usaf_pd",
+    "music_title": "J.S. Bach — Air on the G String (US Air Force Strings)",
+    "music_license": "Public domain (US Government recording)"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/basil_hero_portrait.jpg",
+      "voice_role": "young_female",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 360,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், புனித பெரிய பசில்.",
+          "tts_thanglish": "Inraiya punithar, Punitha Periya Basil.",
+          "subtitle_tamil": "இன்றைய புனிதர் — புனித பெரிய பசில்",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02_intro",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/basil_scriptorium_doctor.jpg",
+      "voice_role": "young_female",
+      "kicker": "JANUARY 2 • MEMORIAL",
+      "hero_en": "Doctor of the *Church.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.07,
+      "pan_x": 0.0,
+      "pan_y": -0.02,
+      "anchor_x": 0.52,
+      "anchor_y": 0.36,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "நான்காம் நூற்றாண்டில் கப்பதோசியாவில் வாழ்ந்த இவர், ஆழ்ந்த அறிவும் அன்பும் கொண்ட ஆயராகவும், திருச்சபை மறைவல்லுநராகவும் விளங்கினார்.",
+          "tts_thanglish": "Naangaam nootraandil Cappadocia-vil vaazhndha ivar, aazhndha arivum anbum konda aayaraagavum, thiruchabai maraivallunaraagavum vilanginaar.",
+          "subtitle_tamil": "நான்காம் நூற்றாண்டில் கப்பதோசியாவில் வாழ்ந்த இவர், சிறந்த ஆயராகவும் மறைவல்லுநராகவும் விளங்கினார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03_monastic",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/basil_cappadocia_monastery.jpg",
+      "voice_role": "young_female",
+      "kicker": "CAESAREA • CAPPADOCIA",
+      "hero_en": "Father of *Monks.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": -0.015,
+      "pan_y": -0.015,
+      "anchor_x": 0.48,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "உலகப் புகழைத் துறந்து துறவற வாழ்க்கையைத் தொடங்கிய இவர், கீழைத் திருச்சபைத் துறவறத்திற்கு நிலையான விதிகளை அமைத்துக் கொடுத்தார்.",
+          "tts_thanglish": "Ulagap pugazhai thurandhu thuravara vaazhkkaiyai thodangiya ivar, keezhai thiruchabai thuravaraththirku nilaiyaana vidhigalai amaiththu koduththaar.",
+          "subtitle_tamil": "உலகப் புகழைத் துறந்து, கீழைத் திருச்சபைத் துறவறத்திற்கு நிலையான விதிகளை அமைத்துக் கொடுத்தார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_04_charity",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/basil_basiliad_charity.jpg",
+      "voice_role": "young_female",
+      "kicker": "THE BASILIAD • MERCY",
+      "hero_en": "Love for the *Poor.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.48,
+      "anchor_y": 0.40,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "ஏழைகள் மற்றும் நோயாளிகளுக்காக மருத்துவமனையும் தங்குமிடமும் உருவாக்கி, கிறிஸ்துவின் கருணையை நேரில் காட்டினார்.",
+          "tts_thanglish": "Ezhaigal matrum noyaaligalukkaaga maruththuvamanaiyum thangumidamum uruvaakki, Kristhuvin karunaiyai neril kaattinaar.",
+          "subtitle_tamil": "ஏழைகள் மற்றும் நோயாளிகளுக்காக மருத்துவமனையும் தங்குமிடமும் உருவாக்கி, கருணையைக் காட்டினார்.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/basil_mass_subleyras.jpg",
+      "voice_role": "young_female",
+      "kicker": "FAITH & COURAGE",
+      "hero_en": "Serve with *Courage.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.07,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.35,
+      "anchor_y": 0.42,
+      "scene_pause_ms": 340,
+      "cues": [
+        {
+          "tts_tamil": "உண்மையான நம்பிக்கை என்பது வெறும் வார்த்தைகள் அல்ல; அது எளியவர்களுக்குச் செய்யும் அன்பான சேவையாகும் என்பதே இவரது செய்தி.",
+          "tts_thanglish": "Unmaiyaana nambikkai enbadhu verum vaarththaigal alla; adhu eliyavargalukku seyyum anbaana sevaiyaagum enbadhe ivaradhu seidhi.",
+          "subtitle_tamil": "உண்மையான நம்பிக்கை வார்த்தைகள் அல்ல; அது எளியவர்களுக்குச் செய்யும் அன்பான சேவையே.",
+          "pause_after_ms": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/basil_hero_portrait.jpg",
+      "voice_role": "young_female",
+      "min_duration_sec": 4.0,
+      "scene_pause_ms": 650,
+      "cues": [
+        {
+          "tts_tamil": "இன்றைய புனிதர், தினமும் அறிய எங்களைப் பின்தொடருங்கள்.",
+          "tts_thanglish": "Inraiya punithar, dhinamum ariya engalai pinthodarungal.",
+          "subtitle_tamil": "இன்றைய புனிதர் — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 200
+        }
+      ]
+    }
+  ]
+}

@@ -124,9 +124,9 @@ def main() -> int:
         today_ist = date.fromisoformat(args.as_of) if args.as_of else datetime.now(tz).date()
         cutoff_date = today_ist - timedelta(days=retention_days)
 
-        gdrive_bin = shutil.which("gdrive")
+        gdrive_bin = shutil.which("gdrive") or ("/opt/antigravity/bin/gdrive" if Path("/opt/antigravity/bin/gdrive").exists() else None)
         if not gdrive_bin:
-            raise RuntimeError("gdrive CLI not found in PATH")
+            raise RuntimeError("gdrive CLI not found in PATH or /opt/antigravity/bin")
 
         items = _list_folder(gdrive_bin, folder_id)
         to_trash: list[dict[str, Any]] = []

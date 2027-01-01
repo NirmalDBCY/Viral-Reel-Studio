@@ -138,42 +138,97 @@ def main() -> int:
                 })
                 return 1
 
-        # Upload completed MP4 to Google Drive ONLY (never GitHub)
-        gdrive_bin = shutil.which("gdrive")
+        # Upload completed MP4 + preview PNG to Google Drive ONLY (never GitHub)
+        import re
+        import time
+
+        gdrive_bin = shutil.which("gdrive") or ("/opt/antigravity/bin/gdrive" if Path("/opt/antigravity/bin/gdrive").exists() else None)
         if not gdrive_bin:
             _append_log({
                 "status": "failed_drive_upload",
                 "target_date": target_date,
                 "video": str(out_mp4),
                 "drive_folder_id": drive_folder_id,
-                "error": "gdrive CLI not found in PATH",
+                "error": "gdrive CLI not found in PATH or /opt/antigravity/bin",
             })
             return 3
 
-        up = subprocess.run(
-            [gdrive_bin, "mutate", "upload", str(out_mp4), "--parent", drive_folder_id],
-            capture_output=True,
-            text=True,
-        )
-        if up.returncode != 0:
+        def _upload_with_retry(local_path: Path, retries: int = 3) -> tuple[bool, str, str]:
+            last_err = ""
+            for attempt in range(1, retries + 1):
+                res_u = subprocess.run(
+                    [gdrive_bin, "mutate", "upload", str(local_path), "--parent", drive_folder_id],
+                    capture_output=True,
+                    text=True,
+                )
+                out_txt = (res_u.stdout or "").strip()
+                err_txt = (res_u.stderr or "").strip()
+                if res_u.returncode == 0:
+                    m_id = re.search(r"ID:\s*([A-Za-z0-9_-]{15,})", out_txt)
+                    return True, (m_id.group(1) if m_id else ""), out_txt[:300]
+                last_err = (err_txt or out_txt)[-500:]
+                if "RATE_LIMIT" in last_err.upper() or "403" in last_err or "429" in last_err:
+                    time.sleep(6 * attempt)
+                    continue
+                break
+            return False, "", last_err
+
+        out_preview = PROJECT_DIR / "output" / "previews" / f"{target_date}-{cfg['meta']['slug']}-preview.png"
+
+        ok_v, vid_id, vid_msg = _upload_with_retry(out_mp4)
+        if not ok_v:
             _append_log({
                 "status": "failed_drive_upload",
                 "target_date": target_date,
                 "video": str(out_mp4),
                 "drive_folder_id": drive_folder_id,
-                "error": (up.stderr or up.stdout)[-500:],
+                "error": vid_msg,
             })
             return 4
+
+        prev_id = ""
+        prev_msg = ""
+        if out_preview.exists():
+            time.sleep(2)
+            ok_p, prev_id, prev_msg = _upload_with_retry(out_preview)
+            if not ok_p:
+                _append_log({
+                    "status": "partial_drive_upload",
+                    "target_date": target_date,
+                    "video": str(out_mp4),
+                    "drive_video_id": vid_id,
+                    "preview": str(out_preview),
+                    "error": prev_msg,
+                })
+                return 5
+
+        # Mark drive_uploaded in history/GENERATED_VIDEOS.json so future retries skip cleanly
+        if GEN_HISTORY_PATH.exists():
+            gh = json.loads(GEN_HISTORY_PATH.read_text(encoding="utf-8"))
+            updated = False
+            for item in gh.get("videos", []):
+                if item.get("date") == target_date and item.get("slug") == cfg["meta"]["slug"]:
+                    item["drive_uploaded"] = True
+                    if vid_id:
+                        item["drive_video_id"] = vid_id
+                    if prev_id:
+                        item["drive_preview_id"] = prev_id
+                    updated = True
+            if updated:
+                GEN_HISTORY_PATH.write_text(json.dumps(gh, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
         _append_log({
             "status": "completed",
             "target_date": target_date,
             "video": str(out_mp4),
+            "preview": str(out_preview) if out_preview.exists() else None,
             "drive_folder_id": drive_folder_id,
-            "drive_output": up.stdout.strip()[:300],
+            "drive_video_id": vid_id or None,
+            "drive_preview_id": prev_id or None,
+            "drive_output": vid_msg,
             "github_upload": "disabled",
         })
-        print(f"[DONE] {target_date} uploaded to Google Drive folder {drive_folder_id}.")
+        print(f"[DONE] {target_date} video + preview uploaded to Google Drive folder {drive_folder_id}.")
         return 0
     finally:
         fcntl.flock(lock_fh.fileno(), fcntl.LOCK_UN)
