@@ -87,6 +87,22 @@
       "drive_uploaded": true,
       "drive_video_id": "1kpYLRHQQGQVILTYxaeihdzBw66DkQjBX",
       "drive_preview_id": "1EFDWxe1mDmp2LUk1UZY-Sd4OVZdq3nMd"
+    },
+    {
+      "date": "2027-01-03",
+      "slug": "epiphany-of-the-lord",
+      "saint": "EPIPHANY OF THE LORD",
+      "theme_id": "deep_purple_silver",
+      "voice_id": "79742acc",
+      "duration_sec": 44.79,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "video_path": "output/videos/2027-01-03-epiphany-of-the-lord.mp4",
+      "preview_path": "output/previews/2027-01-03-epiphany-of-the-lord-preview.png",
+      "srt_path": "output/subtitles/2027-01-03-subtitles.srt",
+      "drive_uploaded": true,
+      "drive_video_id": "1-YPqWPEEIP-5QWr__GMIJJQiyGKzoZYY",
+      "drive_preview_id": "1TdHnd4CdwxrOX5xb57MvrH6IKSqvusm_"
     }
   ]
 }

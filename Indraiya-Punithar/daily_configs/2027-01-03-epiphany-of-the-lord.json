@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "date": "2027-01-03",
+    "slug": "epiphany-of-the-lord",
+    "saint_name_en": "EPIPHANY OF THE LORD",
+    "saint_name_ta": "இறைவெளிப்பாடு பெருவிழா",
+    "feast_badge": "JANUARY 3 • SOLEMNITY",
+    "closing_badge": "INDRAIYA PUNITHAR",
+    "preview_title_en": "INDRAIYA PUNITHAR",
+    "years_display": "",
+    "role_en": "CHRIST, THE LIGHT TO ALL NATIONS",
+    "closing_cta_tamil": "தினமும் ஒரு புனிதரை அறிய பின்தொடருங்கள்",
+    "opening_hook_category": "Curiosity + Bible-Based (Matthew 2:11)",
+    "show_image_credits": false,
+    "theme_id": "deep_purple_silver",
+    "voice_mode": "unique_young_female",
+    "voices": {
+      "young_female": {
+        "profile_id": "79742acc",
+        "instruct": "female, young adult, low pitch, indian accent",
+        "seed": 388
+      }
+    },
+    "music_file": "background_music/2027-01-03_debussy_clair_de_lune_pd.mp3",
+    "music_track_id": "debussy_clair_de_lune_pd",
+    "music_title": "Claude Debussy — Clair de Lune (Suite bergamasque)",
+    "music_license": "Public domain"
+  },
+  "scenes": [
+    {
+      "id": "scene_01_opening",
+      "type": "opening_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/epiphany_hero_star.jpg",
+      "voice_role": "young_female",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 220,
+      "cues": [
+        {
+          "tts_tamil": "தங்கம், சாம்பிராணி, வெள்ளைப்போளம் — அந்த மூன்று பரிசுகளின் அர்த்தம் தெரியுமா?",
+          "tts_thanglish": "Thangam, saambiraani, vellaippolam — andha moondru parisugalin arththam theriyumaa?",
+          "subtitle_tamil": "தங்கம், சாம்பிராணி, வெள்ளைப்போளம் — அந்த மூன்று பரிசுகளின் அர்த்தம் தெரியுமா?",
+          "pause_after_ms": 140
+        }
+      ]
+    },
+    {
+      "id": "scene_02_gifts",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/epiphany_three_gifts.jpg",
+      "voice_role": "young_female",
+      "kicker": "MATTHEW 2:11 • THREE GIFTS",
+      "hero_en": "Three Sacred *Signs.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.50,
+      "anchor_y": 0.45,
+      "scene_pause_ms": 220,
+      "cues": [
+        {
+          "tts_tamil": "தங்கம், இயேசு ஒரு அரசர் என்பதையும்; சாம்பிராணி, அவர் இறைவன் என்பதையும்; வெள்ளைப்போளம், அவர் நமக்காகப் பாடுபடுவார் என்பதையும் உணர்த்துகிறது.",
+          "tts_thanglish": "Thangam, Yesu oru arasar enbadhaiyum; saambiraani, avar Iraivan enbadhaiyum; vellaippolam, avar namakkaaga paadupaduvaar enbadhaiyum unarththugiradhu.",
+          "subtitle_tamil": "தங்கம் அரசரையும், சாம்பிராணி இறைவனையும், வெள்ளைப்போளம் அவரின் பாடுகளையும் உணர்த்துகிறது.",
+          "pause_after_ms": 140
+        }
+      ]
+    },
+    {
+      "id": "scene_03_journey",
+      "type": "editorial",
+      "canvas_mode": "accent",
+      "image": "saint_images/epiphany_magi_caravan.jpg",
+      "voice_role": "young_female",
+      "kicker": "JANUARY 3 • SOLEMNITY",
+      "hero_en": "Follow the *Star.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": 0.015,
+      "pan_y": -0.015,
+      "anchor_x": 0.52,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 220,
+      "cues": [
+        {
+          "tts_tamil": "வானத்தில் தோன்றிய ஒளிநட்சத்திரத்தைப் பின்தொடர்ந்து, தூர தேசத்து ஞானிகள் எல்லா நாடுகளுக்கும் மீட்பரான இயேசுவைத் தேடி வந்தார்கள்.",
+          "tts_thanglish": "Vaanaththil thondriya olinatchaththiraththai pinthodarndhu, dhoora desaththu gnaanigal ellaa naadugalukkum meetparaana Yesuvai thedi vandhaargal.",
+          "subtitle_tamil": "நட்சத்திரத்தைப் பின்தொடர்ந்து, தூர தேசத்து ஞானிகள் இயேசுவைத் தேடி வந்தார்கள்.",
+          "pause_after_ms": 140
+        }
+      ]
+    },
+    {
+      "id": "scene_04_adoration",
+      "type": "editorial",
+      "canvas_mode": "ivory",
+      "image": "saint_images/epiphany_adoration.jpg",
+      "voice_role": "young_female",
+      "kicker": "EPIPHANY • ADORATION",
+      "hero_en": "Humble *Worship.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.07,
+      "pan_x": 0.0,
+      "pan_y": -0.015,
+      "anchor_x": 0.46,
+      "anchor_y": 0.40,
+      "scene_pause_ms": 220,
+      "cues": [
+        {
+          "tts_tamil": "குழந்தை இயேசுவைக் கண்டதும், தங்கள் பெருமையை விட்டுத் தாழ்மையோடு மண்டியிட்டு, அன்போடு அவரை ஆராதித்தார்கள்.",
+          "tts_thanglish": "Kuzhandhai Yesuvai kandadhum, thangal perumaiyai vittu thaazhmaiyodu mandiyittu, anbodu avarai aaraadhiththaargal.",
+          "subtitle_tamil": "குழந்தை இயேசுவைக் கண்டதும், தாழ்மையோடு மண்டியிட்டு அவரை ஆராதித்தார்கள்.",
+          "pause_after_ms": 140
+        }
+      ]
+    },
+    {
+      "id": "scene_05_lesson",
+      "type": "editorial",
+      "canvas_mode": "dark",
+      "image": "saint_images/epiphany_return_road.jpg",
+      "voice_role": "young_female",
+      "kicker": "MATTHEW 2:12",
+      "hero_en": "A New *Road Home.*",
+      "zoom_start": 1.0,
+      "zoom_end": 1.08,
+      "pan_x": -0.015,
+      "pan_y": -0.01,
+      "anchor_x": 0.55,
+      "anchor_y": 0.48,
+      "scene_pause_ms": 220,
+      "cues": [
+        {
+          "tts_tamil": "இயேசுவைச் சந்தித்தவர்கள், பழைய பாதையில் அல்ல; அன்பும் அமைதியும் நிறைந்த புதிய பாதையில் நடப்பார்கள்.",
+          "tts_thanglish": "Yesuvai sandhiththavargal, pazhaiya paadhaiyil alla; anbum amaithiyum niraindha pudhiya paadhaiyil nadappaargal.",
+          "subtitle_tamil": "இயேசுவைச் சந்தித்தவர்கள், பழைய பாதையில் அல்ல; புதிய பாதையில் நடப்பார்கள்.",
+          "pause_after_ms": 140
+        }
+      ]
+    },
+    {
+      "id": "scene_06_closing",
+      "type": "closing_poster",
+      "canvas_mode": "accent",
+      "image": "saint_images/epiphany_hero_star.jpg",
+      "voice_role": "young_female",
+      "min_duration_sec": 3.8,
+      "scene_pause_ms": 480,
+      "cues": [
+        {
+          "tts_tamil": "இறைவெளிப்பாடு பெருவிழா வாழ்த்துகள். பின்தொடருங்கள்.",
+          "tts_thanglish": "Iraivelippaadu peruvizhaa vaazhthugal. Pinthodarungal.",
+          "subtitle_tamil": "இறைவெளிப்பாடு பெருவிழா — தினமும் பின்தொடருங்கள்",
+          "pause_after_ms": 140
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,13 @@
       "track_id": "bach_air_strings_usaf_pd",
       "title": "J.S. Bach — Air on the G String (US Air Force Strings)",
       "license": "Public domain (US Government recording)"
+    },
+    {
+      "date": "2027-01-03",
+      "saint": "EPIPHANY OF THE LORD",
+      "track_id": "debussy_clair_de_lune_pd",
+      "title": "Claude Debussy — Clair de Lune (Suite bergamasque)",
+      "license": "Public domain"
     }
   ]
 }

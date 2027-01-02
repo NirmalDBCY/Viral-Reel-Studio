@@ -1,11 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-02",
   "storage_policy": {
     "drive_only_video_storage": true,
+    "strict_single_folder_only": true,
     "drive_folder_name": "Indraiya Punithar",
     "drive_folder_id": "15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
     "drive_folder_url": "https://drive.google.com/drive/folders/15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
+    "never_touch_other_drive_folders_or_files": true,
     "github_video_upload_enabled": false,
     "github_video_upload_note": "HELD and DISABLED per user instruction (2026-12-31). Existing download-* branches are preserved untouched. Do not commit, push, or upload MP4/WAV files to GitHub unless explicitly reactivated by the user."
   },
@@ -15,6 +17,13 @@
     "video_title_tamil": "இன்றைய புனிதர்",
     "unknown_year_blank": true,
     "show_image_credits": false
+  },
+  "hook_policy": {
+    "enabled": true,
+    "unique_daily_hook_required": true,
+    "never_repeat_previous_hooks": true,
+    "history_file": "history/HOOK_HISTORY.json",
+    "style": "Strong, emotional, spiritual, trend-aware, historically accurate, non-clickbait Tamil opening hook in the first 3-5 seconds; remaining narration flows smoothly without repeating the hook."
   },
   "schedule": {
     "timezone": "Asia/Kolkata",
@@ -29,7 +38,10 @@
   },
   "weekly_drive_cleanup": {
     "enabled": true,
+    "strict_single_folder_only": true,
+    "folder_name": "Indraiya Punithar",
     "folder_id": "15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe",
+    "never_touch_other_drive_folders_or_files": true,
     "retention_days": 7,
     "mode": "trash_recoverable",
     "never_empty_trash": true,
@@ -42,14 +54,16 @@
     "vm_crontab_uses_utc": true
   },
   "voice_pool_policy": {
-    "locked": true,
+    "locked": false,
+    "unique_per_video": true,
     "provider": "voicestudio",
-    "locked_voice_profile_id": "fa545b6c",
-    "locked_voice_name": "Indraiya Punithar Young Female 2027-01-01",
+    "active_voice_profile_id": "79742acc",
+    "active_voice_name": "Indraiya Punithar Young Female 2027-01-03",
+    "history_file": "history/VOICE_HISTORY.json",
     "male_voice_allowed": false,
     "gender": "female",
     "age": "young adult",
-    "instruct": "female, young adult, moderate pitch, indian accent",
+    "style_requirement": "Clear, natural, fluent, human-like emotional young Tamil female delivery — never artificial or robotic.",
     "default_language": "ta",
     "script_mode": "tamil",
     "speed": 0.96,

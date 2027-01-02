@@ -19,6 +19,15 @@
       "eligible_count": 3,
       "trashed_count": 0,
       "errors_count": 0
+    },
+    {
+      "timestamp_ist": "2027-01-02T14:54:36+05:30",
+      "mode": "dry_run",
+      "cutoff_date": "2026-12-26",
+      "kept_count": 11,
+      "eligible_count": 0,
+      "trashed_count": 0,
+      "errors_count": 0
     }
   ],
   "trashed_files": []

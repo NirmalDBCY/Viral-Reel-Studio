@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "policy": "Every daily video must open with a unique, strong, emotional, spiritual, historically accurate, non-clickbait Tamil hook tailored to the day's feast/saint and trend. Never repeat a previous hook.",
+  "used_hooks": [
+    {
+      "date": "2027-01-03",
+      "slug": "epiphany-of-the-lord",
+      "saint_or_feast": "THE EPIPHANY OF THE LORD",
+      "category": "Curiosity + Bible-Based (Matthew 2:11)",
+      "hook_tamil": "தங்கம், சாம்பிராணி, வெள்ளைப்போளம் — அந்த மூன்று பரிசுகளின் அர்த்தம் தெரியுமா?",
+      "hook_english": "Gold, frankincense, and myrrh — do you know the meaning of those three gifts?",
+      "emotion_delivery": "Gentle, curious, wonder-filled young Tamil female tone with tiny pauses between the three gifts."
+    }
+  ]
+}

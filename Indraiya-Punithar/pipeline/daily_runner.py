@@ -82,6 +82,7 @@ def main() -> int:
         tz = ZoneInfo(auto_cfg["schedule"].get("timezone", "Asia/Kolkata"))
         now_ist = datetime.now(tz)
         target_date = args.date or (now_ist.date() + timedelta(days=int(auto_cfg["schedule"].get("target_offset_days", 1)))).isoformat()
+        _append_log({"status": "started", "target_date": target_date, "dry_run": bool(args.dry_run)})
 
         existing = _already_generated(target_date)
         if existing:

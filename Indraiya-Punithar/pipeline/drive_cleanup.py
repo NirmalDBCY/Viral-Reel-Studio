@@ -85,12 +85,52 @@ def _extract_item_date(item: dict[str, Any], tz: ZoneInfo) -> tuple[date, str]:
     raise ValueError(f"Cannot determine date for Drive item: {name}")
 
 
+import time
+
+ALLOWED_FOLDER_ID = "15qYzCDygxMYFiW_VR9FhrUUqRtI8fIGe"
+ALLOWED_FOLDER_NAMES = {"indraiya punithar", "indraiya-punithar"}
+
+
+def _run_gdrive_with_retry(cmd: list[str], retries: int = 4) -> subprocess.CompletedProcess[str]:
+    last: subprocess.CompletedProcess[str] | None = None
+    for attempt in range(1, retries + 1):
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        last = res
+        if res.returncode == 0:
+            return res
+        combined = f"{res.stderr or ''}\n{res.stdout or ''}".upper()
+        if any(k in combined for k in ("RATE_LIMIT", "QUOTA EXCEEDED", "403", "429")) and attempt < retries:
+            time.sleep(6 * attempt)
+            continue
+        break
+    assert last is not None
+    return last
+
+
+def _verify_single_target_folder(gdrive_bin: str, folder_id: str) -> str:
+    """Strict safety order: refuse to inspect or trash outside the single Indraiya Punithar folder."""
+    if folder_id != ALLOWED_FOLDER_ID:
+        raise RuntimeError(
+            f"BLOCKED: Cleanup refused on unauthorized folder_id '{folder_id}'. "
+            f"Strict single-folder policy allows ONLY '{ALLOWED_FOLDER_ID}' (Indraiya Punithar)."
+        )
+    res = _run_gdrive_with_retry([gdrive_bin, "readonly", "info", folder_id, "--json"])
+    if res.returncode != 0:
+        raise RuntimeError(f"gdrive readonly info failed: {(res.stderr or res.stdout).strip()[:400]}")
+    info = json.loads((res.stdout or "{}").strip() or "{}")
+    name = (info.get("name") or "").strip()
+    mime = (info.get("mimeType") or "").strip()
+    if mime and mime != "application/vnd.google-apps.folder":
+        raise RuntimeError(f"BLOCKED: Target ID '{folder_id}' is not a folder ({mime}).")
+    if name.lower() not in ALLOWED_FOLDER_NAMES:
+        raise RuntimeError(
+            f"BLOCKED: Target folder name '{name}' does not match allowed Indraiya Punithar folder."
+        )
+    return name
+
+
 def _list_folder(gdrive_bin: str, folder_id: str) -> list[dict[str, Any]]:
-    res = subprocess.run(
-        [gdrive_bin, "readonly", "ls", folder_id, "--json"],
-        capture_output=True,
-        text=True,
-    )
+    res = _run_gdrive_with_retry([gdrive_bin, "readonly", "ls", folder_id, "--json"])
     if res.returncode != 0:
         raise RuntimeError(f"gdrive readonly ls failed: {(res.stderr or res.stdout).strip()[:400]}")
     out = res.stdout.strip()
@@ -128,6 +168,7 @@ def main() -> int:
         if not gdrive_bin:
             raise RuntimeError("gdrive CLI not found in PATH or /opt/antigravity/bin")
 
+        verified_name = _verify_single_target_folder(gdrive_bin, folder_id)
         items = _list_folder(gdrive_bin, folder_id)
         to_trash: list[dict[str, Any]] = []
         kept: list[dict[str, Any]] = []
@@ -158,11 +199,7 @@ def main() -> int:
         errors: list[dict[str, Any]] = []
         if do_apply and to_trash:
             for rec in to_trash:
-                res = subprocess.run(
-                    [gdrive_bin, "mutate", "trash", rec["id"]],
-                    capture_output=True,
-                    text=True,
-                )
+                res = _run_gdrive_with_retry([gdrive_bin, "mutate", "trash", rec["id"]])
                 if res.returncode == 0:
                     trashed.append({**rec, "trashed_at_ist": _ist_now().isoformat(timespec="seconds")})
                 else:
@@ -177,6 +214,7 @@ def main() -> int:
         summary = {
             "mode": "apply" if do_apply else "dry_run",
             "folder_id": folder_id,
+            "folder_name": verified_name,
             "today_ist": today_ist.isoformat(),
             "retention_days": retention_days,
             "cutoff_date": cutoff_date.isoformat(),

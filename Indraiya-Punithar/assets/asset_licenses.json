@@ -425,6 +425,60 @@
       "used_in": [
         "2027-01-02 Scene 5 (Faith & Courage)"
       ]
+    },
+    {
+      "filename": "saint_images/epiphany_hero_star.jpg",
+      "description": "Classical oil painting style depiction of Magi gazing at the Star of Bethlehem",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-03 Opening Poster, Preview & Closing Poster"
+      ]
+    },
+    {
+      "filename": "saint_images/epiphany_three_gifts.jpg",
+      "description": "Classical oil still life of Gold, Frankincense, and Myrrh under starlight",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-03 Scene 2 (Three Sacred Signs / Hook #8)"
+      ]
+    },
+    {
+      "filename": "saint_images/epiphany_magi_caravan.jpg",
+      "description": "Classical oil painting of Magi desert caravan guided by the silver Star",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-03 Scene 3 (Follow the Star)"
+      ]
+    },
+    {
+      "filename": "saint_images/epiphany_adoration.jpg",
+      "description": "Classical baroque oil painting of Adoration of the Magi",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-03 Scene 4 (Humble Worship)"
+      ]
+    },
+    {
+      "filename": "saint_images/epiphany_return_road.jpg",
+      "description": "Classical oil painting of travelers taking a new dawn road away from palace",
+      "source": "AI-generated reverent sacred artwork (Antigravity generate_image)",
+      "license": "Original generated asset for Indraiya Punithar",
+      "used_in": [
+        "2027-01-03 Scene 5 (A New Road Home)"
+      ]
+    },
+    {
+      "filename": "background_music/2027-01-03_debussy_clair_de_lune_pd.mp3",
+      "description": "Claude Debussy — Clair de Lune (Suite bergamasque), solo piano",
+      "source": "Wikimedia Commons — File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+      "license": "Public domain",
+      "used_in": [
+        "2027-01-03 full Reel background music bed"
+      ]
     }
   ]
 }

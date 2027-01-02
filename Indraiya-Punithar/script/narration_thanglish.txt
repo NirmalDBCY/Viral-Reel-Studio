@@ -1,17 +1,17 @@
 [scene_01_opening]
-Inraiya punithar, Punitha Periya Basil.
+Thangam, saambiraani, vellaippolam — andha moondru parisugalin arththam theriyumaa?
 
-[scene_02_intro]
-Naangaam nootraandil Cappadocia-vil vaazhndha ivar, aazhndha arivum anbum konda aayaraagavum, thiruchabai maraivallunaraagavum vilanginaar.
+[scene_02_gifts]
+Thangam, Yesu oru arasar enbadhaiyum; saambiraani, avar Iraivan enbadhaiyum; vellaippolam, avar namakkaaga paadupaduvaar enbadhaiyum unarththugiradhu.
 
-[scene_03_monastic]
-Ulagap pugazhai thurandhu thuravara vaazhkkaiyai thodangiya ivar, keezhai thiruchabai thuravaraththirku nilaiyaana vidhigalai amaiththu koduththaar.
+[scene_03_journey]
+Vaanaththil thondriya olinatchaththiraththai pinthodarndhu, dhoora desaththu gnaanigal ellaa naadugalukkum meetparaana Yesuvai thedi vandhaargal.
 
-[scene_04_charity]
-Ezhaigal matrum noyaaligalukkaaga maruththuvamanaiyum thangumidamum uruvaakki, Kristhuvin karunaiyai neril kaattinaar.
+[scene_04_adoration]
+Kuzhandhai Yesuvai kandadhum, thangal perumaiyai vittu thaazhmaiyodu mandiyittu, anbodu avarai aaraadhiththaargal.
 
 [scene_05_lesson]
-Unmaiyaana nambikkai enbadhu verum vaarththaigal alla; adhu eliyavargalukku seyyum anbaana sevaiyaagum enbadhe ivaradhu seidhi.
+Yesuvai sandhiththavargal, pazhaiya paadhaiyil alla; anbum amaithiyum niraindha pudhiya paadhaiyil nadappaargal.
 
 [scene_06_closing]
-Inraiya punithar, dhinamum ariya engalai pinthodarungal.
+Iraivelippaadu peruvizhaa vaazhthugal. Pinthodarungal.

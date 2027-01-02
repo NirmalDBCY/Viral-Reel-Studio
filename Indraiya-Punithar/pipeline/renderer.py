@@ -270,8 +270,12 @@ def render_poster_frame(
     else:
         years = raw_years
 
-    name_font = load_font(INSTRUMENT_REGULAR, 108)
+    name_size = 108
     saint_name = meta["saint_name_en"]
+    name_font = load_font(INSTRUMENT_REGULAR, name_size)
+    while name_size > 64 and d.textlength(saint_name, font=name_font) > 900:
+        name_size -= 4
+        name_font = load_font(INSTRUMENT_REGULAR, name_size)
     if years:
         name_y = 1265
         div_y = 1408

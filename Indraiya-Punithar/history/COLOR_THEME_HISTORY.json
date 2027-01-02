@@ -55,6 +55,15 @@
       "primary": "#3B2418",
       "accent": "#DCA950",
       "ivory": "#FCF9F4"
+    },
+    {
+      "date": "2027-01-03",
+      "saint": "EPIPHANY OF THE LORD",
+      "theme_id": "deep_purple_silver",
+      "name": "Deep Purple & Silver",
+      "primary": "#3D1E5B",
+      "accent": "#D4D8E2",
+      "ivory": "#FAF9FC"
     }
   ]
 }

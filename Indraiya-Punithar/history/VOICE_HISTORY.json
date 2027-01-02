@@ -40,6 +40,20 @@
       "accent": "indian accent",
       "seed": 202,
       "role": "odd_date_young_duet"
+    },
+    {
+      "date": "2027-01-03",
+      "saint": "THE EPIPHANY OF THE LORD",
+      "provider": "voicestudio",
+      "profile_id": "79742acc",
+      "name": "Indraiya Punithar Young Female 2027-01-03",
+      "gender": "female",
+      "age": "young adult",
+      "pitch": "low pitch",
+      "accent": "indian accent",
+      "instruct": "female, young adult, low pitch, indian accent",
+      "seed": 388,
+      "role": "single_narrator"
     }
   ]
 }
